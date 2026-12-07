@@ -1,0 +1,707 @@
+[2025-11-13 10:45:42.552] [Sysinit.c:351] [DEBUG] ZigBee_up  uart COM is COM1
+[2025-11-13 10:45:42.556] [Sysinit.c:388] [DEBUG] Sediment_Depth_Temp  uart COM is COM3
+[2025-11-13 10:45:42.556] [Sysinit.c:374] [DEBUG] ADCP  uart COM is COM4
+[2025-11-13 10:45:42.556] [Sysinit.c:381] [DEBUG] Doppler  uart COM is COM0
+[2025-11-13 10:45:42.556] [Sysinit.c:435] [DEBUG] g_RTUID is
+[2025-11-13 10:45:42.556] [Sysinit.c:436] [DEBUG] [00  61  50  12  00]
+[2025-11-13 10:45:42.556] [Sysinit.c:437] [DEBUG] StationID is
+[2025-11-13 10:45:42.560] [Sysinit.c:438] [DEBUG] [36  31  35  30  31  32  30  30  00  00  00  00]
+[2025-11-13 10:45:42.560] [Sysinit.c:445] [DEBUG] g_CenterStationID 1
+[2025-11-13 10:45:42.560] [Sysinit.c:451] [DEBUG] g_stDeviceAddr.u8Motor_Drive_car is 1
+[2025-11-13 10:45:42.564] [Sysinit.c:456] [DEBUG] g_stDeviceAddr.u8Motor_Drive_fish is 2
+[2025-11-13 10:45:42.564] [Sysinit.c:461] [DEBUG] g_stDeviceAddr.u8Encoder_car is 1
+[2025-11-13 10:45:42.564] [Sysinit.c:466] [DEBUG] g_stDeviceAddr.u8Encoder_fish is 2
+[2025-11-13 10:45:42.568] [Sysinit.c:476] [DEBUG] g_stDeviceAddr.u8Relay_2_port_power is 241
+[2025-11-13 10:45:42.568] [Sysinit.c:481] [DEBUG] g_stDeviceAddr.u8Relay_2_port2_break is 48
+[2025-11-13 10:45:42.568] [Sysinit.c:486] [DEBUG] g_stDeviceAddr.u8Relay_8_port is 3
+[2025-11-13 10:45:42.572] [Sysinit.c:491] [DEBUG] g_stDeviceAddr.u8DMA_5213 is 1
+[2025-11-13 10:45:42.572] [Sysinit.c:496] [DEBUG] g_stDeviceAddr.u8WaterLevel is 1
+[2025-11-13 10:45:42.572] [Sysinit.c:506] [DEBUG] g_stDeviceAddr.u8TouchScreenAddr is 16
+[2025-11-13 10:45:42.576] [Sysinit.c:501] [DEBUG] g_stDeviceAddr.Coulomb_Addr is 2
+[2025-11-13 10:45:42.576] [Sysinit.c:512] [DEBUG] g_stDeviceAddr.u8SedimentAddr is 243
+[2025-11-13 10:45:42.576] [Sysinit.c:524] [DEBUG] g_stDeviceAddr.u8Doppler is 1
+[2025-11-13 10:45:42.580] [Sysinit.c:683] [DEBUG] SET_LOG_LEVEL: 1
+[2025-11-13 10:45:42.580] [Sysinit.c:542] [DEBUG] u16WaterType  is 0 cm
+[2025-11-13 10:45:42.580] [Sysinit.c:536] [DEBUG] WaterBase  is 600 cm
+[2025-11-13 10:45:42.584] [Sysinit.c:582] [DEBUG] g_stTyls_config.u16CarAdjustLen  is 20 
+[2025-11-13 10:45:42.584] [Sysinit.c:587] [DEBUG] g_stTyls_config.u16FishAdjustLen  is 15 
+[2025-11-13 10:45:42.588] [Sysinit.c:602] [DEBUG] g_stTyls_config.stRotatorConfig.fa_value   is 0.009600
+[2025-11-13 10:45:42.588] [Sysinit.c:610] [DEBUG] g_stTyls_config.stRotatorConfig.fb_value   is 0.050000
+[2025-11-13 10:45:42.588] [Sysinit.c:617] [DEBUG] g_stTyls_config.stRotatorConfig.u16n_value   is 1
+[2025-11-13 10:45:42.588] [Sysinit.c:594] [DEBUG] StandbyTime  is 60 minutes
+[2025-11-13 10:45:42.588] [Sysinit.c:783] [DEBUG] DC_Motor COM fd is
+[2025-11-13 10:45:42.592] [smoothmonitor.c:133] [DEBUG] init_buffer SUCCESS
+[2025-11-13 10:45:42.600] [smoothmonitor.c:133] [DEBUG] init_buffer SUCCESS
+[2025-11-13 10:45:42.604] [smoothmonitor.c:133] [DEBUG] init_buffer SUCCESS
+[2025-11-13 10:45:42.608] [smoothmonitor.c:133] [DEBUG] init_buffer SUCCESS
+[2025-11-13 10:45:42.612] [smoothmonitor.c:133] [DEBUG] init_buffer SUCCESS
+[2025-11-13 10:45:42.612] [UartProcess.c:199] [DEBUG] Uart receive thread id is: 628
+[2025-11-13 10:45:44.616] [Sysinit.c:882] [DEBUG] g_stDevicelist.DeviceNum IS 5
+[2025-11-13 10:45:44.616] [UartProcess.c:75] [DEBUG] StartDealTaskThread thread id 3013604448 start success!
+[2025-11-13 10:45:44.616] [UartProcess.c:75] [DEBUG] StartDealTaskThread thread id 3005215840 start success!
+[2025-11-13 10:45:44.616] [UartProcess.c:75] [DEBUG] StartDealTaskThread thread id 2996827232 start success!
+[2025-11-13 10:45:44.616] [UartProcess.c:75] [DEBUG] StartDealTaskThread thread id 2988438624 start success!
+[2025-11-13 10:45:44.620] [UartProcess.c:109] [DEBUG] pUartinfo  ringfifo SIZE is: 4096,uart fd is 7
+[2025-11-13 10:45:44.620] [UartProcess.c:75] [DEBUG] StartDealTaskThread thread id 2977952864 start success!
+[2025-11-13 10:45:44.624] [Sysinit.c:990] [DEBUG] InitTcpCommunication SUCCESS
+[2025-11-13 10:45:44.624] [send_queue.c:56] [DEBUG] Send queue initialized successfully
+[2025-11-13 10:45:44.624] [task_queue.c:235] [DEBUG] Add task to queue
+[2025-11-13 10:45:44.628] [UartProcess.c:109] [DEBUG] pUartinfo  ringfifo SIZE is: 4096,uart fd is 6
+[2025-11-13 10:45:44.628] [UartProcess.c:109] [DEBUG] pUartinfo  ringfifo SIZE is: 4096,uart fd is 5
+[2025-11-13 10:45:44.628] [sensor_proc.c:416] [DEBUG] Simple sensor state machine poll task started
+[2025-11-13 10:45:44.632] [UartProcess.c:109] [DEBUG] pUartinfo  ringfifo SIZE is: 4096,uart fd is 4
+[2025-11-13 10:45:44.632] [UartProcess.c:109] [DEBUG] pUartinfo  ringfifo SIZE is: 4096,uart fd is 8
+[2025-11-13 10:45:44.636] [timer_manager.c:318] [DEBUG] timer_init SUCCESS
+[2025-11-13 10:45:44.636] [Sysinit.c:925] [DEBUG] Watch dog init success,fd is 10
+[2025-11-13 10:45:44.644] [timer_manager.c:373] [DEBUG] timer 1 add SUCCESS (Task: -1)
+[2025-11-13 10:45:45.648] [main.c:191] [DEBUG] version is 0.1
+[2025-11-13 10:45:45.648] [main.c:198] [DEBUG] g_stM2UpFramepara.fd IS 4
+[2025-11-13 10:45:45.648] [WaterLevel.c:47] [DEBUG] ReadWaterLevel Send data is 
+[2025-11-13 10:45:45.652] [WaterLevel.c:48] [DEBUG] [01  03  03  e8  00  01  04  7a]
+[2025-11-13 10:45:45.652] [dma_5213.c:203] [DEBUG] DMA_5213_POWER_OFF,COM IS RS485_COM
+[2025-11-13 10:45:45.816] [dma_5213.c:420] [DEBUG] RELAY_CTRL  SUCCESS
+[2025-11-13 10:45:45.916] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 1 bytes of data
+[2025-11-13 10:45:45.916] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1 bytes,fifolen is 1
+[2025-11-13 10:45:47.656] [dma_5213.c:203] [DEBUG] DMA_5213_POWER_OFF,COM IS RS232_COM
+[2025-11-13 10:45:48.076] [dma_5213.c:420] [DEBUG] RELAY_CTRL  SUCCESS
+[2025-11-13 10:45:49.660] [dma_5213.c:186] [DEBUG] DMA_5213_POWER_ON,COM IS RS485_COM
+[2025-11-13 10:45:49.976] [dma_5213.c:420] [DEBUG] RELAY_CTRL  SUCCESS
+[2025-11-13 10:45:51.664] [dma_5213.c:186] [DEBUG] DMA_5213_POWER_ON,COM IS RS232_COM
+[2025-11-13 10:45:51.876] [dma_5213.c:420] [DEBUG] RELAY_CTRL  SUCCESS
+[2025-11-13 10:45:51.980] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 3 bytes of data
+[2025-11-13 10:45:51.980] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 3 bytes,fifolen is 3
+[2025-11-13 10:45:53.668] [sediment.c:29] [DEBUG] Send wipe lens command
+[2025-11-13 10:45:53.668] [CRC.c:131] [DEBUG] send modbus data  success
+[2025-11-13 10:45:53.668] [CRC.c:132] [DEBUG] [f3  06  19  b6  ff  ff  7b  d2]
+[2025-11-13 10:45:53.668] [timer_manager.c:373] [DEBUG] timer 2 add SUCCESS (Task: -1)
+[2025-11-13 10:45:53.668] [timer_manager.c:373] [DEBUG] timer 3 add SUCCESS (Task: -1)
+[2025-11-13 10:45:53.668] [timer_manager.c:373] [DEBUG] timer 4 add SUCCESS (Task: -1)
+[2025-11-13 10:45:53.668] [timer_manager.c:373] [DEBUG] timer 5 add SUCCESS (Task: -1)
+[2025-11-13 10:45:53.668] [timer_manager.c:373] [DEBUG] timer 6 add SUCCESS (Task: -1)
+[2025-11-13 10:45:53.668] [timer_manager.c:373] [DEBUG] timer 7 add SUCCESS (Task: -1)
+[2025-11-13 10:45:53.780] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 4 bytes of data
+[2025-11-13 10:45:53.780] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 4 bytes,fifolen is 4
+[2025-11-13 10:45:54.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:45:55.180] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 53 bytes of data
+[2025-11-13 10:45:55.180] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 53 bytes,fifolen is 53
+[2025-11-13 10:45:55.480] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 64 bytes of data
+[2025-11-13 10:45:55.480] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 64 bytes,fifolen is 64
+[2025-11-13 10:45:55.780] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 65 bytes of data
+[2025-11-13 10:45:55.780] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 65 bytes,fifolen is 65
+[2025-11-13 10:45:55.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:45:56.080] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 169 bytes of data
+[2025-11-13 10:45:56.080] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 169 bytes,fifolen is 169
+[2025-11-13 10:45:56.380] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 68 bytes of data
+[2025-11-13 10:45:56.380] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 68 bytes,fifolen is 68
+[2025-11-13 10:45:56.680] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 64 bytes of data
+[2025-11-13 10:45:56.680] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 64 bytes,fifolen is 64
+[2025-11-13 10:45:56.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:45:56.980] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 70 bytes of data
+[2025-11-13 10:45:56.980] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 70 bytes,fifolen is 70
+[2025-11-13 10:45:57.280] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 64 bytes of data
+[2025-11-13 10:45:57.280] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 64 bytes,fifolen is 64
+[2025-11-13 10:45:57.580] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 65 bytes of data
+[2025-11-13 10:45:57.580] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 65 bytes,fifolen is 65
+[2025-11-13 10:45:57.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:45:57.880] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 78 bytes of data
+[2025-11-13 10:45:57.880] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 78 bytes,fifolen is 78
+[2025-11-13 10:45:58.180] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 120 bytes of data
+[2025-11-13 10:45:58.180] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 120 bytes,fifolen is 120
+[2025-11-13 10:45:58.480] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 66 bytes of data
+[2025-11-13 10:45:58.480] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 66 bytes,fifolen is 66
+[2025-11-13 10:45:58.780] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 67 bytes of data
+[2025-11-13 10:45:58.780] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 67 bytes,fifolen is 67
+[2025-11-13 10:45:58.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:45:59.080] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 166 bytes of data
+[2025-11-13 10:45:59.080] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 166 bytes,fifolen is 166
+[2025-11-13 10:45:59.380] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 67 bytes of data
+[2025-11-13 10:45:59.380] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 67 bytes,fifolen is 67
+[2025-11-13 10:45:59.680] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 66 bytes of data
+[2025-11-13 10:45:59.680] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 66 bytes,fifolen is 66
+[2025-11-13 10:45:59.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:45:59.980] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 115 bytes of data
+[2025-11-13 10:45:59.980] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 115 bytes,fifolen is 115
+[2025-11-13 10:46:00.280] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 66 bytes of data
+[2025-11-13 10:46:00.280] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 66 bytes,fifolen is 66
+[2025-11-13 10:46:00.580] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 66 bytes of data
+[2025-11-13 10:46:00.580] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 66 bytes,fifolen is 66
+[2025-11-13 10:46:00.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:46:00.880] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 73 bytes of data
+[2025-11-13 10:46:00.880] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 73 bytes,fifolen is 73
+[2025-11-13 10:46:01.180] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 123 bytes of data
+[2025-11-13 10:46:01.180] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 123 bytes,fifolen is 123
+[2025-11-13 10:46:01.480] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 66 bytes of data
+[2025-11-13 10:46:01.480] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 66 bytes,fifolen is 66
+[2025-11-13 10:46:01.780] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 65 bytes of data
+[2025-11-13 10:46:01.780] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 65 bytes,fifolen is 65
+[2025-11-13 10:46:01.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:46:02.080] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 182 bytes of data
+[2025-11-13 10:46:02.080] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 182 bytes,fifolen is 182
+[2025-11-13 10:46:02.380] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 81 bytes of data
+[2025-11-13 10:46:02.380] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 81 bytes,fifolen is 81
+[2025-11-13 10:46:02.680] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 79 bytes of data
+[2025-11-13 10:46:02.680] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 79 bytes,fifolen is 79
+[2025-11-13 10:46:02.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:46:02.980] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 115 bytes of data
+[2025-11-13 10:46:02.980] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 115 bytes,fifolen is 115
+[2025-11-13 10:46:03.280] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 78 bytes of data
+[2025-11-13 10:46:03.280] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 78 bytes,fifolen is 78
+[2025-11-13 10:46:03.580] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 78 bytes of data
+[2025-11-13 10:46:03.580] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 78 bytes,fifolen is 78
+[2025-11-13 10:46:03.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:46:03.880] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 89 bytes of data
+[2025-11-13 10:46:03.880] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 89 bytes,fifolen is 89
+[2025-11-13 10:46:04.180] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 122 bytes of data
+[2025-11-13 10:46:04.180] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 122 bytes,fifolen is 122
+[2025-11-13 10:46:04.480] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 78 bytes of data
+[2025-11-13 10:46:04.480] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 78 bytes,fifolen is 78
+[2025-11-13 10:46:04.780] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 78 bytes of data
+[2025-11-13 10:46:04.780] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 78 bytes,fifolen is 78
+[2025-11-13 10:46:04.872] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-13 10:46:05.080] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 186 bytes of data
+[2025-11-13 10:46:05.080] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 186 bytes,fifolen is 186
+[2025-11-13 10:46:05.380] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 77 bytes of data
+[2025-11-13 10:46:05.380] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 77 bytes,fifolen is 77
+[2025-11-13 10:46:05.680] [lingkuai_adcp.c:275] [DEBUG] ADCP idle state, discarding 77 bytes of data
+[2025-11-13 10:46:05.680] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 77 bytes,fifolen is 77
+[2025-11-13 10:46:05.780] [zigbee_Data_proc.c:1008] [DEBUG] kfifo get Datalen:0031,Zigbee_rec need proc data is
+[2025-11-13 10:46:05.780] [zigbee_Data_proc.c:1010] [DEBUG] [aa  bb  03  04  21  00  25  11  11  09  42  18  2d  00  00  00  21  00  00  00  49  00  00  00  36  31  35  30  31  32  30  30  00  00  00  00  08  00  00  00  04  ff  ff  ff  ff  bd  e1  ee  ff]
+[2025-11-13 10:46:05.780] [zigbee_Data_proc.c:1059] [DEBUG] Local time: 1763001965, Received time: 1762825338, Diff: 176627 seconds
+[2025-11-11 09:42:18.000] [dtudata_proc.c:257] [DEBUG] CommandCodeProc DATA is 
+[2025-11-11 09:42:18.000] [dtudata_proc.c:258] [DEBUG] [2d  00  00  00  21  00  00  00  49  00  00  00  36  31  35  30  31  32  30  30  00  00  00  00  08  00  00  00  04]
+[2025-11-11 09:42:18.000] [dtudata_proc.c:1914] [DEBUG] Receive Sensor Start Stop Signal,Element is 8,signal is 4
+[2025-11-11 09:42:18.004] [zigbee_Data_proc.c:1991] [DEBUG] SendReceiveResponse_Inner,Result is 0,source is 4,dest is 3,DATA is 
+[2025-11-11 09:42:18.008] [zigbee_Data_proc.c:1992] [DEBUG] [79  00  00  00  29  00  00  00  a7  aa  ff  ff  36  31  35  30  31  32  30  30  00  00  00  00  04  02  49  00  00  00  2d  00  08  00  00  00  00]
+[2025-11-11 09:42:18.008] [send_queue.c:252] [DEBUG] SendDirection:ZigBee_up, data is
+[2025-11-11 09:42:18.008] [send_queue.c:253] [DEBUG] [aa  bb  04  03  29  00  25  11  11  09  42  18  79  00  00  00  29  00  00  00  a7  aa  ff  ff  36  31  35  30  31  32  30  30  00  00  00  00  04  02  49  00  00  00  2d  00  08  00  00  00  00  ff  ff  ff  ff  5d  ae  ee  ff]
+[2025-11-11 09:42:18.012] [zigbee_Data_proc.c:1773] [DEBUG] fishInnerStatr_stopProc: elements = 8,signal is 4
+[2025-11-11 09:42:18.012] [zigbee_Data_proc.c:1803] [DEBUG] fishInnerStatr_stopProc: VE_ADCP
+[2025-11-11 09:42:18.016] [task_queue.c:235] [DEBUG] Add task to queue
+[2025-11-11 09:42:18.016] [lingkuai_adcp.c:223] [DEBUG] ADCP state machine force reset, all data cleared
+[2025-11-11 09:42:18.016] [lingkuai_adcp.c:235] [DEBUG] ADCP start signal set
+[2025-11-11 09:42:18.020] [sensor_proc.c:469] [DEBUG] VE ADCP measurement started
+[2025-11-11 09:42:18.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:18.092] [lingkuai_adcp.c:296] [DEBUG] ADCP start signal received, force reset and start configuration
+[2025-11-11 09:42:18.092] [lingkuai_adcp.c:223] [DEBUG] ADCP state machine force reset, all data cleared
+[2025-11-11 09:42:18.092] [dma_5213.c:186] [DEBUG] DMA_5213_POWER_ON,COM IS RS232_COM
+[2025-11-11 09:42:18.092] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:18.092] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:18.100] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.100] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.100] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.100] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.100] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.100] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.104] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.108] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.108] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.108] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.112] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.112] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.116] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 140
+[2025-11-11 09:42:18.120] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 140 bytes of data
+[2025-11-11 09:42:18.120] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:18.120] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1120 bytes,fifolen is 140
+[2025-11-11 09:42:18.396] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.396] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.400] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.404] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.404] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.408] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.408] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.408] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.412] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.412] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.416] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 139
+[2025-11-11 09:42:18.416] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 139 bytes of data
+[2025-11-11 09:42:18.420] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:18.420] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1112 bytes,fifolen is 139
+[2025-11-11 09:42:18.696] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.696] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.696] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.696] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.696] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.700] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.700] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.704] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.704] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.708] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.708] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.712] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.712] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.716] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.716] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.720] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.720] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.724] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.724] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.728] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 81
+[2025-11-11 09:42:18.732] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 81 bytes of data
+[2025-11-11 09:42:18.732] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:18.732] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1053 bytes,fifolen is 81
+[2025-11-11 09:42:18.996] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:18.996] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:18.996] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.000] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.000] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.004] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.004] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.008] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.008] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.012] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.012] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.016] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.020] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.020] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.020] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.024] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.024] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.028] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.028] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.032] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:19.036] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:19.036] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:19.036] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1040 bytes,fifolen is 80
+[2025-11-11 09:42:19.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:19.192] [lingkuai_adcp.c:410] [WARNING] Config1 timeout, retry 1/10
+[2025-11-11 09:42:19.292] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:19.292] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:19.296] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 199
+[2025-11-11 09:42:19.296] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 199 bytes of data
+[2025-11-11 09:42:19.296] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 199
+[2025-11-11 09:42:19.296] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 199 bytes of data
+[2025-11-11 09:42:19.300] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 199
+[2025-11-11 09:42:19.300] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 199 bytes of data
+[2025-11-11 09:42:19.304] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 199
+[2025-11-11 09:42:19.304] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 199 bytes of data
+[2025-11-11 09:42:19.308] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 199
+[2025-11-11 09:42:19.308] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 199 bytes of data
+[2025-11-11 09:42:19.312] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:19.312] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1194 bytes,fifolen is 199
+[2025-11-11 09:42:19.596] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:19.596] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:19.596] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:19.596] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:19.596] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:19.600] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:19.604] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:19.604] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:19.608] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:19.608] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:19.612] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:19.612] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:19.616] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:19.616] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1183 bytes,fifolen is 169
+[2025-11-11 09:42:19.896] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.896] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.896] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.896] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.896] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.900] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.900] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.900] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.900] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.900] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.904] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.904] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.908] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.908] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.912] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.912] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.916] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.916] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.920] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.920] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.924] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.924] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.928] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 79
+[2025-11-11 09:42:19.928] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 79 bytes of data
+[2025-11-11 09:42:19.932] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:19.932] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1027 bytes,fifolen is 79
+[2025-11-11 09:42:20.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:20.196] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.196] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.196] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.200] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.200] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.204] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.204] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.204] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.204] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.208] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.212] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.212] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.216] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.216] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.220] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.220] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.224] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 110
+[2025-11-11 09:42:20.224] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 110 bytes of data
+[2025-11-11 09:42:20.228] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:20.228] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1100 bytes,fifolen is 110
+[2025-11-11 09:42:20.392] [lingkuai_adcp.c:410] [WARNING] Config1 timeout, retry 2/10
+[2025-11-11 09:42:20.492] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:20.492] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:20.496] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.496] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.496] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.496] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.500] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.500] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.504] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.504] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.508] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.508] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.512] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.512] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.516] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.516] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.520] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.520] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.524] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.524] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.528] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 95
+[2025-11-11 09:42:20.528] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 95 bytes of data
+[2025-11-11 09:42:20.528] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:20.528] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1045 bytes,fifolen is 95
+[2025-11-11 09:42:20.796] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:20.796] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:20.796] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:20.796] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:20.796] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:20.800] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:20.804] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:20.804] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:20.808] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:20.808] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:20.812] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 169
+[2025-11-11 09:42:20.812] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 169 bytes of data
+[2025-11-11 09:42:20.816] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:20.816] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1183 bytes,fifolen is 169
+[2025-11-11 09:42:21.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:21.096] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.096] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.096] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.100] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.100] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.104] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.104] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.104] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.104] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.104] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.108] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.108] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.112] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.112] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.112] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.116] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.120] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.120] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.124] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.124] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.128] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:21.128] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:21.132] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:21.132] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1056 bytes,fifolen is 88
+[2025-11-11 09:42:21.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.400] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.400] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.400] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.404] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.404] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.408] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.408] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.408] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.412] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.416] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.416] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.420] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 128
+[2025-11-11 09:42:21.420] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 128 bytes of data
+[2025-11-11 09:42:21.424] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:21.424] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1152 bytes,fifolen is 128
+[2025-11-11 09:42:21.592] [lingkuai_adcp.c:410] [WARNING] Config1 timeout, retry 3/10
+[2025-11-11 09:42:21.692] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:21.692] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:21.696] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.696] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.696] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.696] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.700] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.704] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.704] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.708] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.708] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.712] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.712] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.716] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.716] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.720] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.720] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.724] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.728] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.728] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 94
+[2025-11-11 09:42:21.728] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 94 bytes of data
+[2025-11-11 09:42:21.728] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:21.732] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1034 bytes,fifolen is 94
+[2025-11-11 09:42:21.996] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 166
+[2025-11-11 09:42:21.996] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 166 bytes of data
+[2025-11-11 09:42:22.000] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 166
+[2025-11-11 09:42:22.000] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 166 bytes of data
+[2025-11-11 09:42:22.004] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 166
+[2025-11-11 09:42:22.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 166 bytes of data
+[2025-11-11 09:42:22.008] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 166
+[2025-11-11 09:42:22.008] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 166 bytes of data
+[2025-11-11 09:42:22.012] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 166
+[2025-11-11 09:42:22.012] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 166 bytes of data
+[2025-11-11 09:42:22.016] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 166
+[2025-11-11 09:42:22.016] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 166 bytes of data
+[2025-11-11 09:42:22.020] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:22.020] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1162 bytes,fifolen is 166
+[2025-11-11 09:42:22.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:22.296] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 181
+[2025-11-11 09:42:22.296] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 181 bytes of data
+[2025-11-11 09:42:22.300] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 181
+[2025-11-11 09:42:22.300] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 181 bytes of data
+[2025-11-11 09:42:22.304] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 181
+[2025-11-11 09:42:22.304] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 181 bytes of data
+[2025-11-11 09:42:22.308] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 181
+[2025-11-11 09:42:22.308] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 181 bytes of data
+[2025-11-11 09:42:22.312] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 181
+[2025-11-11 09:42:22.312] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 181 bytes of data
+[2025-11-11 09:42:22.312] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:22.316] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1086 bytes,fifolen is 181
+[2025-11-11 09:42:22.596] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.596] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.596] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.600] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.600] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.604] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.604] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.604] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.604] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.604] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.608] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.608] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.612] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.612] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.616] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.616] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.620] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.624] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.624] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.624] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.628] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.628] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.632] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 80
+[2025-11-11 09:42:22.632] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 80 bytes of data
+[2025-11-11 09:42:22.632] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:22.632] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1040 bytes,fifolen is 80
+[2025-11-11 09:42:22.792] [lingkuai_adcp.c:410] [WARNING] Config1 timeout, retry 4/10
+[2025-11-11 09:42:22.892] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:22.892] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:22.896] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.896] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.896] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.900] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.900] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.900] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.900] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.900] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.904] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.904] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.908] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.908] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.908] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.908] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.916] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.916] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.920] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.920] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.924] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.924] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.928] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 93
+[2025-11-11 09:42:22.928] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 93 bytes of data
+[2025-11-11 09:42:22.932] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:22.932] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1116 bytes,fifolen is 93
+[2025-11-11 09:42:23.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:23.196] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:23.196] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:23.196] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:23.196] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:23.200] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:23.200] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:23.200] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:23.204] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:23.204] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:23.208] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1060 bytes,fifolen is 212
+[2025-11-11 09:42:23.500] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.500] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.500] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.500] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.500] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.500] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.504] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.504] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.508] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.508] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.512] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.512] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.516] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.516] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.520] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.520] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.524] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.524] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.528] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.528] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.532] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 88
+[2025-11-11 09:42:23.532] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 88 bytes of data
+[2025-11-11 09:42:23.532] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:23.532] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1056 bytes,fifolen is 88
+[2025-11-11 09:42:23.800] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.800] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.800] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.804] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.804] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.804] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.804] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.804] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.808] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.808] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.812] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.812] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.816] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.816] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.820] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.820] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.824] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.824] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.828] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.828] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.832] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.832] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.836] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.836] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.840] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:23.840] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:23.844] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:23.844] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1050 bytes,fifolen is 75
+[2025-11-11 09:42:23.992] [lingkuai_adcp.c:410] [WARNING] Config1 timeout, retry 5/10
+[2025-11-11 09:42:24.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:24.092] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:24.092] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:24.100] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.100] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.100] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.104] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.104] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.108] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.112] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.112] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.116] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.116] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.120] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.120] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.124] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.124] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.128] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.128] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.132] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 103
+[2025-11-11 09:42:24.132] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 103 bytes of data
+[2025-11-11 09:42:24.132] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:24.132] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1030 bytes,fifolen is 103
+[2025-11-11 09:42:24.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 157
+[2025-11-11 09:42:24.400] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 157 bytes of data
+[2025-11-11 09:42:24.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 157
+[2025-11-11 09:42:24.400] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 157 bytes of data
+[2025-11-11 09:42:24.400] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 157
+[2025-11-11 09:42:24.404] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 157 bytes of data
+[2025-11-11 09:42:24.408] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 157
+[2025-11-11 09:42:24.408] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 157 bytes of data
+[2025-11-11 09:42:24.412] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 157
+[2025-11-11 09:42:24.412] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 157 bytes of data
+[2025-11-11 09:42:24.416] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 157
+[2025-11-11 09:42:24.416] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 157 bytes of data
+[2025-11-11 09:42:24.420] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:24.420] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1099 bytes,fifolen is 157
+[2025-11-11 09:42:24.700] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.700] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.700] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.700] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.704] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.704] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.708] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.708] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.712] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.712] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.716] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.716] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.720] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.720] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.724] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.724] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.728] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.728] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.732] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.732] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.736] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.736] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.740] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 75
+[2025-11-11 09:42:24.740] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 75 bytes of data
+[2025-11-11 09:42:24.740] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:24.740] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1050 bytes,fifolen is 75
+[2025-11-11 09:42:25.000] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.000] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.000] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.004] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.004] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.004] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.004] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.008] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.012] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.012] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.016] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.016] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.020] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.020] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.024] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.024] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.028] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.028] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.032] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.032] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.036] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.036] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.040] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 74
+[2025-11-11 09:42:25.040] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 74 bytes of data
+[2025-11-11 09:42:25.040] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:25.040] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1036 bytes,fifolen is 74
+[2025-11-11 09:42:25.092] [WebSeriver.c:458] [DEBUG] SendStatusFrame ,fish state is  1
+[2025-11-11 09:42:25.192] [lingkuai_adcp.c:410] [WARNING] Config1 timeout, retry 6/10
+[2025-11-11 09:42:25.292] [lingkuai_adcp.c:141] [DEBUG] ADCP config1 sent, length: 122
+[2025-11-11 09:42:25.292] [lingkuai_adcp.c:390] [DEBUG] ADCP config1 sent, waiting for response
+[2025-11-11 09:42:25.300] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:25.300] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:25.304] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:25.304] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:25.308] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:25.308] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:25.312] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 0 bytes,fifolen is 212
+[2025-11-11 09:42:25.312] [lingkuai_adcp.c:1057] [DEBUG] Non-measuring state, skipping 212 bytes of data
+[2025-11-11 09:42:25.312] [lingkuai_adcp.c:287] [ERROR] ADCP recv buffer overflow
+[2025-11-11 09:42:25.312] [lingkuai_adcp.c:1039] [DEBUG] State machine data processed, consumed: 1060 bytes,fifolen is 212

@@ -1,0 +1,123 @@
+#this is config file
+# 无行车后口分配：水平/铅鱼驱动分口 + DMA5213 直挂 DRIVE
+# COM1=水平驱动  COM2=铅鱼驱动(原 RTK 空闲)  COM3=DMA5213 转子计数(原触摸屏空闲,屏已在 RTU Qt)
+# 若现场仍用 DRIVE 大彩屏，把 TouchScreen 改回 3，DMA_5213 改到其它空闲口
+DC_MOTOR  = 1
+DC_MOTOR_FISH = 2
+DMA_5213 = 3
+#RTK_DEVICE = 2
+#TouchScreen = 3
+Break_relay = 4
+ZigBee_up = 5
+ZigBee_down = 6
+
+baudrate1 = 38400
+baudrate2 = 38400
+baudrate3 = 9600
+baudrate4 = 9600
+baudrate5 = 38400
+baudrate6 = 38400
+
+StationID =20250328
+CenterStationID = 1
+
+Motor_Drive_car_Addr =  1
+Motor_Drive_fish_Addr = 2
+Encoder_car_Addr = 1
+Encoder_fish_Addr = 2
+Relay_2_port_power_Addr = 1
+Relay_2_port_break_Addr =2
+Relay_8_port_Addr = 3
+Rotator_Addr = 1
+WaterLevel_Addr = 1
+TouchScreenAddr = 16
+Coulomb_Addr = 2
+SedimentAddr = 243
+Deepth_Tempe = 1
+DMA_5213_addr = 1
+#铅鱼类型 1-智能铅鱼  2-传统铅鱼
+Fish_type = 2
+Car_Adjust_Pos = 500
+Fish_Adjust_Pos = 200
+
+WaterType = 0
+WaterBase =600
+CarDistenseAdjust =8
+FishDistenseAdjust =5
+a_value = 0.0096
+b_value = 0.05
+Circel_value = 1
+StandbyTime = 60
+ReverseDirection = 1
+MotorSpeed = 500
+#是否启用拉偏
+Enable_mount_pos = 0
+#是否下降到平台
+Enable_Down_to_platform = 1
+Radar_Duration = 30
+Rotator_Duration = 90
+Doppler_Duration = 30
+Sediment_Duration = 40
+Temperature_Duration = 30
+
+zhuta_gaodu = 560
+futa_gaodu = 560
+Landao_kuadu = 210
+Landao_chuidu = 5
+Qianyu_zhongliang = 150
+Lansheng_changdu = 40
+Lansheng_zizong = 1000
+Qianyu_anzhuanggaodu = 60
+ADCP_RAW_MODE = 0
+
+
+TCP_MODE = client
+CONNECT_IP_MODE = 1
+TCP_SERVER_IP = 192.168.1.233
+TCP_SERVER_PORT = 8889
+TCP_LOCAL_PORT = 6105
+
+# 双连接模式：1启用,0禁用
+TCP_DUAL_MODE=0
+
+# 第二个连接模式：1=IP直接连接,2=域名解析
+TCP_CONNECT_MODE2=2
+
+# 第二个服务器地址（IP或域名）
+TCP_SERVER_IP2=wish.cjh.com.cn
+
+# 第二个服务器端口
+TCP_SERVER_PORT2=26100
+
+# RTU<->DRIVE 直连TCP：DRIVE为客户端,主动连接RTU(192.168.1.232:5002)
+RTU_TCP_IP = 192.168.1.232
+RTU_TCP_PORT = 5002
+
+# TCP超时和网桥配置
+TCP_BRIDGE_TIMEOUT = 5000      # 网桥超时
+TCP_MAX_RETRY = 10             # 最大重试次数
+TCP_KEEPALIVE = 1              # 启用TCP keepalive
+TCP_QUICK_ACK = 1              # 启用快速ACK
+TCP_TIMEOUT_SECONDS = 30        # 客户端模式：30s 未收到对端数据即断开重连（半开连接检测）
+
+# 日志配置
+SET_LOG_LEVEL = 1
+#定位类型  1-RTK定位    2-编码器定位
+LOCATION_TYPE = 2
+#基准点类     1-配置文件  2-自主定位
+BASE_POINT_TYPE = 1        
+#基准点纬度
+BASE_LAT = 30.16919453
+#基准点精度
+BASE_LON = 111.92298427
+#基准点海拔
+BASE_ATL = 54.119
+
+
+# ===== 测流引擎选择 =====
+# 0=原 MeasureStateMachine（自动测量状态机）
+# 1=简化状态机 simple_measure.c（只支持 传统转子+雷达,支持测深垂线/多点测速）
+MEASURE_ENGINE = 1
+# RTU<->DRIVE 应用层心跳：1=发 0=不发(两侧版本不一致时置0)
+RTU_TCP_HEARTBEAT = 1
+# the file end!

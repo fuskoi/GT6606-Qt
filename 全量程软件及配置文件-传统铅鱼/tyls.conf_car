@@ -1,0 +1,77 @@
+#this is config file new
+
+ZigBee_up= 1
+chuantong_zhuanzi = 2
+Coulomb = 3
+Radar_Speed = 4
+DMA_5213 = 5
+Encoder = 6
+
+#Encoder =6
+#Sensor =2
+#ZigBee = 3
+#Relay = 4
+#Encoder =4
+#ZigBee_down = 2
+#DC_MOTOR =5
+baudrate1 = 38400
+baudrate2 = 9600
+baudrate3 = 9600
+baudrate4 = 9600
+baudrate5 = 9600
+baudrate6 = 38400
+
+StationID =60602142
+CenterStationID = 1
+
+Motor_Drive_car_Addr =  1
+Motor_Drive_fish_Addr = 2
+Encoder_car_Addr = 1
+#Encoder_fish_Addr = 2
+Encoder_fish_incar_Addr = 3
+Relay_2_port_power_Addr = 1
+Relay_2_port_break_Addr = 48
+Relay_8_port_Addr = 3
+Rotator_Addr = 1
+WaterLevel_Addr = 1
+TouchScreenAddr = 16
+Coulomb_Addr = 2
+SedimentAddr = 243
+Deepth_Tempe = 9
+Radar_Speed_Addr  = 7
+DMA_5213_addr = 1
+RotatorMeasureTime = 30
+Fish_encoder_dm = 12.3
+WaterType = 0   
+WaterBase =600
+CarDistenseAdjust = 20
+FishDistenseAdjust = 15
+a_value = 0.0096
+b_value = 0.05
+Circel_value = 1
+StandbyTime = 60
+# server  or client
+TCP_MODE = server
+
+TCP_SERVER_IP = 192.168.0.233      # 本机(CAR)IP,服务端模式仅用于显示/记录 
+
+TCP_SERVER_PORT = 8889 
+          
+TCP_LOCAL_PORT = 8889         
+
+# TCP.....................
+TCP_BRIDGE_TIMEOUT = 5000      
+TCP_MAX_RETRY = 10            
+TCP_KEEPALIVE = 1             
+TCP_QUICK_ACK = 1             
+TCP_TIMEOUT_SECONDS = 10        # 仅客户端模式有效；服务端请用 TCP_CLIENT_TIMEOUT
+TCP_CLIENT_TIMEOUT = 30         # 服务端：客户端静默 30s 即剔除
+TCP_MAX_CLIENTS = 1             # 单客户端模式：只允许 DRIVE 一个连接       
+SET_LOG_LEVEL = 1
+
+# RTU 的 IP/端口：升级方案A中本机需要 wget 到 RTU 的 httpd 拉取固件
+# （RTU_TCP_IP 未配置时退回代码里的默认值 192.168.0.232）
+RTU_TCP_IP = 192.168.0.232
+RTU_TCP_PORT = 5002
+
+#the file end!

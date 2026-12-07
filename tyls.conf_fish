@@ -1,0 +1,87 @@
+#this is config file
+#通信端口配置
+#Deepth_Tempe = 1
+ZigBee_up = 2
+DMA_5213 = 3
+Sediment_Depth_Temp = 4
+VE_ADCP = 5
+Doppler = 1
+
+#Encoder =6
+#Sensor =2
+#ZigBee = 3
+#Relay = 4
+#Encoder =4
+#DC_MOTOR =5
+
+
+
+#波特率配置
+baudrate1 = 9600
+baudrate2 = 38400
+baudrate3 = 9600
+baudrate4 = 9600
+baudrate5 = 115200
+baudrate6 = 9600
+#站码
+StationID =61501200
+CenterStationID = 1
+#Mobus设备地址,填10进制数据即可,比如地址0x01直接填1 ,0x02直接填2
+Motor_Drive_car_Addr =  1
+Motor_Drive_fish_Addr = 2
+Encoder_car_Addr = 1
+Encoder_fish_Addr = 2
+Relay_2_port_power_Addr = 241
+Relay_2_port_break_Addr = 48
+Relay_8_port_Addr = 3
+DMA_5213_addr = 1
+WaterLevel_Addr = 1
+TouchScreenAddr = 16
+Coulomb_Addr = 2
+SedimentAddr = 243
+Deepth_Tempe_Addr = 9
+Doppler_Addr = 1
+RotatorMeasureTime = 30
+
+WaterType = 0         #0-雷达水位计  255 - 被动水位
+ADCPType = 2
+ADCP_RAW_MODE = 0
+WaterBase =600
+CarDistenseAdjust = 20
+FishDistenseAdjust = 15
+a_value = 0.0096
+b_value = 0.05
+Circel_value = 1
+StandbyTime = 60
+ReverseDirection = 1  #0-不反向  1-反向
+MotorSpeed = 500    #电机转速
+#ultrasonic = 6
+
+# TCP通信配置
+TCP_MODE = client
+CONNECT_IP_MODE = 1
+TCP_SERVER_IP = 192.168.1.233
+TCP_SERVER_PORT = 8889
+TCP_LOCAL_PORT = 6105
+
+# 双连接模式：1启用,0禁用
+TCP_DUAL_MODE=0
+
+# 第二个连接模式：1=IP直接连接,2=域名解析
+TCP_CONNECT_MODE2=2
+
+# 第二个服务器地址（IP或域名）
+TCP_SERVER_IP2=wish.cjh.com.cn
+
+# 第二个服务器端口
+TCP_SERVER_PORT2=26100
+
+# TCP超时和网桥配置
+TCP_BRIDGE_TIMEOUT = 5000      # 网桥超时
+TCP_MAX_RETRY = 10             # 最大重试次数
+TCP_KEEPALIVE = 1              # 启用TCP keepalive
+TCP_QUICK_ACK = 1              # 启用快速ACK
+TCP_TIMEOUT_SECONDS = 10        # 5秒无数据断开连接
+
+# cm
+@

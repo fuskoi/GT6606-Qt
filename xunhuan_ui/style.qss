@@ -1,0 +1,81 @@
+QMainWindow {
+    background: #f0f2f5;
+}
+QWidget {
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 11px;
+    color: #2c3e50;
+}
+QTabWidget::pane {
+    border: 1px solid #d8dee6;
+    background: #ffffff;
+}
+QTabBar::tab {
+    background: #e6ebf2;
+    color: #34495e;
+    padding: 4px 7px;
+    border: 1px solid #d8dee6;
+    border-bottom: none;
+}
+QTabBar::tab:selected {
+    background: #ffffff;
+    color: #1f6fb2;
+    border-bottom: 2px solid #3498db;
+}
+QTableWidget {
+    background: #ffffff;
+    alternate-background-color: #f7f9fc;
+    gridline-color: #e2e8f0;
+    border: 1px solid #d8dee6;
+    font-size: 10px;
+}
+QHeaderView::section {
+    background: #3498db;
+    color: #ffffff;
+    padding: 4px;
+    border: none;
+    font-size: 10px;
+    font-weight: bold;
+}
+QTableWidget::item:selected {
+    background: #bfe3ff;
+    color: #1a1a1a;
+}
+QPushButton {
+    background: #3498db;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    min-width: 96px;
+    min-height: 36px;
+    font-size: 12px;
+}
+QPushButton:hover { background: #2980b9; }
+QPushButton:pressed { background: #1f6fb2; }
+
+/* ---- 参数配置: 内嵌虚拟键盘 ---- */
+QWidget#vkPanel {
+    background: #eef2f7;
+    border: 1px solid #cfd8e3;
+    border-radius: 6px;
+}
+/* 数字/字母键: 覆盖全局 min-width, 紧凑排列, 适合触摸 */
+QWidget#vkPanel QPushButton {
+    min-width: 0px;
+    min-height: 30px;
+    padding: 4px 0px;
+    font-size: 13px;
+    background: #ffffff;
+    color: #1f4e79;
+    border: 1px solid #b9c6d4;
+    border-radius: 4px;
+}
+/* 功能键(Aa/符号/退格/清空/收起) 用橙色区分 */
+QWidget#vkPanel QPushButton#vkFunc {
+    background: #f0a04b;
+    color: #ffffff;
+    border: 1px solid #d98935;
+}
+QStatusBar { color: #5a6b7c; }
+QLabel#statusLabel { color: #7f8c8d; }
