@@ -78,14 +78,6 @@ static int MotorUartIndexBySlave(uint8_t slave)
     return -1;
 }
 
-static int MotorUartIndexBySeri(int MotorSeri)
-{
-    uint8_t slave = (MotorSeri == MOTOR_FISH)
-                        ? g_stDeviceAddr.u8Motor_Drive_fish
-                        : g_stDeviceAddr.u8Motor_Drive_car;
-    return MotorUartIndexBySlave(slave);
-}
-
 /* 最近一次成功发出的速度帧，用于抑制"同一个速度反复下发" */
 #define MOTOR_TX_LAST_MAX       6
 typedef struct {

@@ -229,12 +229,14 @@ static int SichuanSendRnp(int8_t i8BridgeState /* -1=按现场状态 */, int8_t 
 {
     char  st[11];
     char  body[128];
-    char  tm[16];
+    char  tm[32];
     time_t now = time(NULL);
     struct tm tmv;
 
     localtime_r(&now, &tmv);
-    snprintf(tm, sizeof(tm), "%02d%02d%02d%02d", tmv.tm_mon + 1, tmv.tm_mday, tmv.tm_hour, tmv.tm_min);
+    snprintf(tm, sizeof(tm), "%02u%02u%02u%02u",
+             (unsigned)(tmv.tm_mon + 1), (unsigned)tmv.tm_mday,
+             (unsigned)tmv.tm_hour, (unsigned)tmv.tm_min);
 
     SichuanAmsLocalStation(st);
 
@@ -526,14 +528,15 @@ static void SichuanEchoTT(void)
 {
     char body[64];
     char st[11];
-    char tm[16];
+    char tm[32];
     time_t now = time(NULL);
     struct tm tmv;
 
     localtime_r(&now, &tmv);
-    snprintf(tm, sizeof(tm), "%02d%02d%02d%02d%02d%02d",
-             (tmv.tm_year + 1900) % 100, tmv.tm_mon + 1, tmv.tm_mday,
-             tmv.tm_hour, tmv.tm_min, tmv.tm_sec);
+    snprintf(tm, sizeof(tm), "%02u%02u%02u%02u%02u%02u",
+             (unsigned)((tmv.tm_year + 1900) % 100), (unsigned)(tmv.tm_mon + 1),
+             (unsigned)tmv.tm_mday, (unsigned)tmv.tm_hour,
+             (unsigned)tmv.tm_min, (unsigned)tmv.tm_sec);
     SichuanAmsLocalStation(st);
     snprintf(body, sizeof(body), "ST %s TT %s CN 102", st, tm);
     SichuanSendBody(body);

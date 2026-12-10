@@ -1,4 +1,5 @@
 #include "timer_manager.h"
+#include "Common.h"
 #include "log.h"
 #include "task_queue.h"
 TimerManager manager;
@@ -425,7 +426,7 @@ static void* timer_thread(void* arg) {
 
             if (timer->fd >= 0)
             {
-                (void)read(timer->fd, &exp, sizeof(exp));   /* 清空到期计数，失败不影响状态判断 */
+                IGNORE_RESULT(read(timer->fd, &exp, sizeof(exp)));   /* 清空到期计数，失败不影响状态判断 */
             }
 
             // 检查定时器是否暂停

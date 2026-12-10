@@ -1,4 +1,4 @@
-﻿win-credentials
+win-credentials
 *.o
 moc_*.cpp
 moc_*.h
@@ -15,4 +15,7 @@ debug.log
 *.lg
 xunhuan-src.tgz
 tools/__pycache__/
-docs/GT660X用户光盘(V2.3)/
+docs/GT660X*/
+.workbuddy/
+online_nisha*
+*.exe

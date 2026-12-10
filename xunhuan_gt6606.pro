@@ -81,6 +81,11 @@ HEADERS += \
     xunhuan_ui/button_beep_filter.h \
     xunhuan_ui/screen_idle_filter.h
 
-QMAKE_CFLAGS += -std=c11 -Wall
-QMAKE_CXXFLAGS += -Wall
+# 与三家店工程一致：压制历史 C 代码噪声告警，避免淹没真实错误
+# （unused-parameter / sign-compare / missing-field-initializers / type-limits 等）
+WARN_QUIET = -Wno-unused-parameter -Wno-sign-compare -Wno-missing-field-initializers \
+    -Wno-type-limits -Wno-unused-variable -Wno-unused-but-set-variable \
+    -Wno-unused-function -Wno-missing-braces
+QMAKE_CFLAGS += -std=c11 -Wall $$WARN_QUIET
+QMAKE_CXXFLAGS += -Wall $$WARN_QUIET
 LIBS += -lpthread -lm -lrt

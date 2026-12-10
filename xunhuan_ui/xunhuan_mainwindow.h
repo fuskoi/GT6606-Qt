@@ -107,7 +107,6 @@ private:
     QLabel *m_lblBrand;
     QLabel *m_lblClock;
     QLabel *m_lblStation;
-    QLabel *m_lblBiz;
     QLabel *m_lblDrive;
     QLabel *m_lblCenter;
     QLabel *m_lblSichuan;

@@ -116,5 +116,17 @@ fi
 
 echo "OK: $BIN (RTU_DEVICE + Qt)"
 file "$BIN" 2>/dev/null || true
+ls -l "$BIN"
+
+# 拷回 Windows/共享源码目录，方便在资源管理器里看到
+if [ -n "$SRC" ] && [ -d "$SRC" ] && [ "$SRC" != "$DST" ]; then
+  cp -f "$BIN" "$SRC/xunhuan_gt6606"
+  cp -f "$BIN" "$SRC/xunhuan_gt6606.arm"
+  echo "Copied to: $SRC/xunhuan_gt6606  and  $SRC/xunhuan_gt6606.arm"
+elif [ -d "$DST" ]; then
+  cp -f "$BIN" "$DST/xunhuan_gt6606.arm"
+  echo "Also: $DST/xunhuan_gt6606.arm"
+fi
+
 echo "Deploy: bash $DST/deploy_xunhuan.sh"
 echo "Board: cd /work/xunhuan && ./run_xunhuan.sh   # 不要跑 xunhuan_drive"

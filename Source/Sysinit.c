@@ -195,7 +195,11 @@ bool ReadConfig(void)
         LOG(LOG_ERROR, "GetConfigAppDir Error");
         return false;
     }
-    sprintf(configFileName,"%s%s",configFileName,CONFIG_FILE_PATH);
+    {
+        char baseDir[256];
+        memcpy(baseDir, configFileName, sizeof(baseDir));
+        snprintf(configFileName, sizeof(configFileName), "%s%s", baseDir, CONFIG_FILE_PATH);
+    }
     LOG(LOG_INFO,"config file Path is %s",configFileName);
     FILE* pFile = fopen(configFileName,"rb");
     if(NULL == pFile)
@@ -896,7 +900,7 @@ bool ReadConfig(void)
 
         if(strcasecmp(keyStr,"TCP_SERVER_IP") == 0)
         {
-            strncpy(g_stTcpConfig.server_ip, valueStr, sizeof(g_stTcpConfig.server_ip)-1);
+            snprintf(g_stTcpConfig.server_ip, sizeof(g_stTcpConfig.server_ip), "%s", valueStr);
             LOG(LOG_DEBUG, "TCP server IP: %s", g_stTcpConfig.server_ip);
         }
 
@@ -965,7 +969,7 @@ bool ReadConfig(void)
 
         if(strcasecmp(keyStr,"TCP_CLIENT_ID") == 0)
         {
-            strncpy(g_stTcpConfig.client_id_str, valueStr, sizeof(g_stTcpConfig.client_id_str)-1);
+            snprintf(g_stTcpConfig.client_id_str, sizeof(g_stTcpConfig.client_id_str), "%s", valueStr);
             LOG(LOG_DEBUG, "TCP client ID: %s", g_stTcpConfig.client_id_str);
         }
 
@@ -978,7 +982,7 @@ bool ReadConfig(void)
             LOG(LOG_DEBUG, "TCP_DUAL_MODE: %d", tcp_dual_mode);
         }
         if(strcasecmp(keyStr,"TCP_SERVER_IP2") == 0) {
-            strncpy(tcp_server_ip2, valueStr, sizeof(tcp_server_ip2)-1);
+            snprintf(tcp_server_ip2, sizeof(tcp_server_ip2), "%s", valueStr);
             LOG(LOG_DEBUG, "TCP_SERVER_IP2: %s", tcp_server_ip2);
         }
         if(strcasecmp(keyStr,"TCP_SERVER_PORT2") == 0) {
@@ -1048,7 +1052,8 @@ bool ReadConfig(void)
     if (g_stTcpConfig.mode == TCP_MODE_CLIENT) 
     {
         g_stTcpConfig.target_count = 1;  // 至少第一个
-        strncpy(g_stTcpConfig.targets[0].server_addr, g_stTcpConfig.server_ip, sizeof(g_stTcpConfig.targets[0].server_addr)-1);
+        snprintf(g_stTcpConfig.targets[0].server_addr, sizeof(g_stTcpConfig.targets[0].server_addr),
+                 "%s", g_stTcpConfig.server_ip);
         g_stTcpConfig.targets[0].server_port = g_stTcpConfig.server_port;
         g_stTcpConfig.targets[0].addr_mode = g_stTcpConfig.connect_ip_mode;
         g_stTcpConfig.targets[0].enabled = 1;
@@ -1618,7 +1623,7 @@ void signal_handler(int sig) {
     
     // 使用write系统调用输出信号信息
     const char sig_msg[] = "\n=== EMERGENCY SHUTDOWN: Signal ";
-    write(STDERR_FILENO, sig_msg, sizeof(sig_msg)-1);
+    IGNORE_RESULT(write(STDERR_FILENO, sig_msg, sizeof(sig_msg)-1));
     
     // 安全地将信号编号转换为字符串
     char sig_num[16];
@@ -1642,8 +1647,8 @@ void signal_handler(int sig) {
     }
     sig_num[i] = '\0';
     
-    write(STDERR_FILENO, sig_num, i);
-    write(STDERR_FILENO, " ===\n", 5);
+    IGNORE_RESULT(write(STDERR_FILENO, sig_num, i));
+    IGNORE_RESULT(write(STDERR_FILENO, " ===\n", 5));
     
     // 获取堆栈跟踪（仅地址）
     void *array[30];
@@ -1651,7 +1656,7 @@ void signal_handler(int sig) {
     
     // 输出堆栈地址
     const char trace_msg[] = "Stack trace (addresses only):\n";
-    write(STDERR_FILENO, trace_msg, sizeof(trace_msg)-1);
+    IGNORE_RESULT(write(STDERR_FILENO, trace_msg, sizeof(trace_msg)-1));
     
     for (size_t idx = 0; idx < size; idx++) {
         // 手动格式化地址,避免使用非安全函数
@@ -1671,8 +1676,8 @@ void signal_handler(int sig) {
         hex_buf[pos++] = '\n';
         hex_buf[pos] = '\0';
         
-        write(STDERR_FILENO, "  ", 2);
-        write(STDERR_FILENO, hex_buf, pos);
+        IGNORE_RESULT(write(STDERR_FILENO, "  ", 2));
+        IGNORE_RESULT(write(STDERR_FILENO, hex_buf, pos));
     }
     
     // 紧急关闭socket（使用原始系统调用）

@@ -42,11 +42,7 @@ int DMA_5213_SendDataCmd(uint8_t SubAddr,uint8_t FuncCode, uint16_t RegAddr,uint
 	memcpy(buffer,(uint8_t * )&stSendFrame,sizeof(MODBUS_FRAME));
 	//LOG(LOG_DEBUG,"Sensor send data is");
 	//LOG_ARRAY(LOG_DEBUG,buffer,sizeof(MODBUS_FRAME),"%02x");
-    #ifdef FISH_DEVICE
-    write(g_stDevicelist.UartList[g_stDevicelist.DMA_5213].i32fd, buffer, sizeof(MODBUS_FRAME));
-    #else
-    write(g_stDevicelist.UartList[g_stDevicelist.DMA_5213].i32fd, buffer, sizeof(MODBUS_FRAME));
-    #endif
+    IGNORE_RESULT(write(g_stDevicelist.UartList[g_stDevicelist.DMA_5213].i32fd, buffer, sizeof(MODBUS_FRAME)));
 	
 	return SUCCESS;
 }
@@ -416,7 +412,7 @@ int DMA_5213_recData_Proc(KFIFO_ID pData)
             {
                 MODBUS_FRAME stframe;
                 memcpy(&stframe, tempbuff, sizeof(MODBUS_FRAME));
-                if(stframe.u16StartAddr == SWITCH_DO_STATUS);
+                if(stframe.u16StartAddr == SWITCH_DO_STATUS)
                 {
                     g_bRelayCtrlSuccess = true;
                     LOG(LOG_DEBUG,"RELAY_CTRL  SUCCESS");

@@ -186,7 +186,7 @@ int ReadSectionPara(SetSection *pstSection)
 		tmp = (char*)malloc(file_size * sizeof(char) + 1); //根据文件大小为tmp动态分配空间
 		memset(tmp, '\0', file_size * sizeof(char));  //初始化此控件内容,否则可能会有乱码
 		fseek(pFile, 0, SEEK_SET);                 //重新将指针指向文件首部
-		fread(tmp, sizeof(char), file_size, pFile); //开始读取整个文件
+		IGNORE_RESULT(fread(tmp, sizeof(char), file_size, pFile)); //开始读取整个文件
 		printf("duanmian.data is");
 
 		for(i= 0;i< file_size;i++)
@@ -298,7 +298,7 @@ int ReadSectionPara_new(SetSection_new *pstSection)
 		tmp = (char*)malloc(file_size * sizeof(char) + 1); //根据文件大小为tmp动态分配空间
 		memset(tmp, '\0', file_size * sizeof(char));  //初始化此控件内容,否则可能会有乱码
 		fseek(pFile, 0, SEEK_SET);                 //重新将指针指向文件首部
-		fread(tmp, sizeof(char), file_size, pFile); //开始读取整个文件
+		IGNORE_RESULT(fread(tmp, sizeof(char), file_size, pFile)); //开始读取整个文件
 		printf("duanmian_new.data is");
 
 		for(i= 0;i< file_size;i++)
@@ -402,7 +402,7 @@ int ReadCablewayPara(SetCableway *pstSetCableway)
 		tmp = (char*)malloc(file_size * sizeof(char) + 1); //根据文件大小为tmp动态分配空间
 		memset(tmp, '\0', file_size * sizeof(char));  //初始化此控件内容,否则可能会有乱码
 		fseek(pFile, 0, SEEK_SET);                 //重新将指针指向文件首部
-		fread(tmp, sizeof(char), file_size, pFile); //开始读取整个文件
+		IGNORE_RESULT(fread(tmp, sizeof(char), file_size, pFile)); //开始读取整个文件
 		LOG(LOG_DEBUG,"[缆道参数] 本地加载缆道参数成功");
 		LOG_ARRAY(LOG_DEBUG,tmp,file_size,"%02x");
 		fclose(pFile);
@@ -503,7 +503,7 @@ int ReadAutoMeasurePara(AutoMeasure  *pstAutoMeasure)
 		tmp = (char*)malloc(file_size * sizeof(char) + 1); //根据文件大小为tmp动态分配空间
 		memset(tmp, '\0', file_size * sizeof(char));  //初始化此控件内容,否则可能会有乱码
 		fseek(pFile, 0, SEEK_SET);                 //重新将指针指向文件首部
-		fread(tmp, sizeof(char), file_size, pFile); //开始读取文件全部内容
+		IGNORE_RESULT(fread(tmp, sizeof(char), file_size, pFile)); //开始读取文件全部内容
 		LOG(LOG_DEBUG,"automeasure.data  file_size is %d,data is ",file_size);
 		LOG_ARRAY(LOG_DEBUG,tmp,file_size,"%02x");
 		
@@ -2630,7 +2630,7 @@ int ReadRotatorConfig(ROTATOR_CONFIG *pstRotatorconfig)
 		tmp = (char*)malloc(file_size * sizeof(char) + 1); //根据文件大小为tmp动态分配空间
 		memset(tmp, '\0', file_size * sizeof(char));  //初始化此控件内容,否则可能会有乱码
 		fseek(pFile, 0, SEEK_SET);                 //重新将指针指向文件首部
-		fread(tmp, sizeof(char), file_size, pFile); //开始读取整个文件
+		IGNORE_RESULT(fread(tmp, sizeof(char), file_size, pFile)); //开始读取整个文件
 		LOG(LOG_DEBUG,"rotator.data is");
 		LOG_ARRAY(LOG_DEBUG,tmp,file_size,"%02x");
 		fclose(pFile);
@@ -3361,7 +3361,7 @@ void ServeLogFile(void *arg)
              LOG_FILE, LOG_SERVE_PORT);
     LOG(LOG_DEBUG, "ServeLogFile: serving %s on port %d", LOG_FILE, LOG_SERVE_PORT);
     LOG(LOG_DEBUG, "ServeLogFile: cmd=%s", cmd);
-    system(cmd);
+    IGNORE_RESULT(system(cmd));
 }
 
 /*
@@ -4215,7 +4215,7 @@ void ProcessUpgradePacket(void *arg)
                          "killall httpd 2>/dev/null; sleep 1; busybox httpd -h %s -p %d",
                          FIRMWARE_CACHE_DIR, FIRMWARE_HTTP_PORT);
                 LOG(LOG_DEBUG, "RTU starting httpd: %s", httpd_cmd);
-                system(httpd_cmd);
+                IGNORE_RESULT(system(httpd_cmd));
 
                 // 2. 构造"固件就绪，请拉取"通知包：u16Seri=0xFFFF, u32FileSize=0, 无数据
                 uint8_t notify_buf[sizeof(SeriverCommandHead) + 1 + sizeof(UpdateSoftwareHead) + 4];

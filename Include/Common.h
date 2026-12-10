@@ -31,6 +31,9 @@
 #include "task_queue.h"
 #include "smoothmonitor.h"
 #include "log.h"
+
+/* 消化 write/read/fread/system 等 warn_unused_result，不改变原行为 */
+#define IGNORE_RESULT(expr) do { if (expr) {} } while (0)
  //#include <asm-generic/siginfo.h>
 #define MAX_PATH 260     
 #ifdef FISH_DEVICE

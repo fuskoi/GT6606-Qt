@@ -455,10 +455,6 @@ int Relay_powerSendDataCmd(uint8_t SubAddr,uint8_t FuncCode, uint16_t RegAddr,ui
 	memcpy(buffer,(uint8_t * )&stSendFrame,sizeof(MODBUS_FRAME));
 	//LOG(LOG_DEBUG,"Sensor send data is");
 	//LOG_ARRAY(LOG_DEBUG,buffer,sizeof(MODBUS_FRAME),"%02x");
-    write(g_stDevicelist.UartList[g_stDevicelist.Relay].i32fd, buffer, sizeof(MODBUS_FRAME));
-    
-    
-    
-	
+    IGNORE_RESULT(write(g_stDevicelist.UartList[g_stDevicelist.Relay].i32fd, buffer, sizeof(MODBUS_FRAME)));
 	return SUCCESS;
 }

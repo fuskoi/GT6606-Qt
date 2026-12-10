@@ -154,7 +154,6 @@ XunhuanMainWindow::XunhuanMainWindow(QWidget *parent)
     , m_lblBrand(0)
     , m_lblClock(0)
     , m_lblStation(0)
-    , m_lblBiz(0)
     , m_lblDrive(0)
     , m_lblCenter(0)
     , m_lblSichuan(0)
@@ -235,18 +234,18 @@ void XunhuanMainWindow::setMetric(QLabel *box, const QString &value, const QStri
         const QString title = box->property("title").toString();
         box->setText(QStringLiteral(
             "<span style='color:#5a6b7c;font-size:%1px;'>%2</span>"
-            "&nbsp;&nbsp;<span style='color:%3;font-size:%4px;font-weight:800;'>%5</span>")
-                         .arg(uiS(15))
+            "&nbsp;&nbsp;<span style='color:%3;font-size:%4px;font-weight:700;'>%5</span>")
+                         .arg(uiS(12))
                          .arg(title)
                          .arg(color)
-                         .arg(uiS(26))
+                         .arg(uiS(18))
                          .arg(value));
         box->setStyleSheet(QStringLiteral(
             "QLabel{background:#ffffff;border:1px solid #d8dee6;"
             "border-radius:%1px;padding:%2px %3px;}")
+                               .arg(uiS(6))
                                .arg(uiS(8))
-                               .arg(uiS(12))
-                               .arg(uiS(16)));
+                               .arg(uiS(10)));
         return;
     }
     const QString title = box->property("title").toString();
@@ -597,15 +596,13 @@ void XunhuanMainWindow::buildUi()
     m_lblClock = new QLabel(QStringLiteral("--"), topBar);
     m_lblStation = new QLabel(QStringLiteral("站 --"), topBar);
     m_lblDrive = new QLabel(QStringLiteral("DRIVE --"), topBar);
-    m_lblCenter = new QLabel(QStringLiteral("中心 --"), topBar);
+    m_lblCenter = new QLabel(QStringLiteral("4G --"), topBar);
     m_lblSichuan = new QLabel(QStringLiteral("AMS --"), topBar);
-    m_lblBiz = new QLabel(QStringLiteral("业务 未启动"), topBar);
     m_lblClock->setObjectName(QStringLiteral("statusChip"));
     m_lblStation->setObjectName(QStringLiteral("statusChip"));
     m_lblDrive->setObjectName(QStringLiteral("statusChip"));
     m_lblCenter->setObjectName(QStringLiteral("statusChip"));
     m_lblSichuan->setObjectName(QStringLiteral("statusChip"));
-    m_lblBiz->setObjectName(QStringLiteral("statusChip"));
 
     top->addWidget(m_lblBrand);
     top->addStretch();
@@ -613,7 +610,6 @@ void XunhuanMainWindow::buildUi()
     top->addWidget(m_lblDrive);
     top->addWidget(m_lblCenter);
     top->addWidget(m_lblSichuan);
-    top->addWidget(m_lblBiz);
     top->addWidget(m_lblClock);
     rootLay->addWidget(topBar);
 
@@ -678,7 +674,7 @@ QWidget *XunhuanMainWindow::buildHomePage()
         QLabel *box = makeVal(parent, title);
         box->setProperty("compactMetric", true);
         box->setWordWrap(false);
-        box->setMinimumHeight(uiS(52));
+        box->setMinimumHeight(uiS(40));
         box->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
         box->setAlignment(Qt::AlignVCenter | Qt::AlignLeft);
         setMetric(box, QStringLiteral("--"));
@@ -1711,9 +1707,6 @@ void XunhuanMainWindow::appendUiLog(const QString &line)
 void XunhuanMainWindow::setBizEnabled(bool on)
 {
     m_bizOk = on;
-    setStatusChip(m_lblBiz,
-                  on ? QStringLiteral("业务 就绪") : QStringLiteral("业务 启动中"),
-                  on ? QStringLiteral("#27ae60") : QStringLiteral("#e67e22"));
     updateBizActionGates();
 }
 
@@ -1730,7 +1723,6 @@ void XunhuanMainWindow::onBusinessReady(int result)
         appendUiLog(QStringLiteral("RTU 业务启动成功"));
     } else {
         setBizEnabled(false);
-        setStatusChip(m_lblBiz, QStringLiteral("业务 失败"), QStringLiteral("#e74c3c"));
         appendUiLog(QStringLiteral("RTU 业务启动失败"));
     }
 }
@@ -1869,7 +1861,7 @@ void XunhuanMainWindow::onRefresh()
                       linkColor(s.drive_tcp_ok));
     }
     setStatusChip(m_lblCenter,
-                  s.center_tcp_ok ? QStringLiteral("中心 已连") : QStringLiteral("中心 未连"),
+                  s.center_tcp_ok ? QStringLiteral("4G 已连") : QStringLiteral("4G 未连"),
                   linkColor(s.center_tcp_ok));
     setStatusChip(m_lblSichuan,
                   s.sichuan_enabled ? QStringLiteral("AMS 开") : QStringLiteral("AMS 关"),

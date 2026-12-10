@@ -1217,7 +1217,7 @@ int SetButtonStatus(uint8_t ScreenID,uint8_t ButtonID,uint8_t state)
     buf[pos ++] = 0xFF;
     buf[pos ++] = 0xFC;
     buf[pos ++] = 0xFF;
-    (void)write(g_touchScrenFd, buf, pos);
+    IGNORE_RESULT(write(g_touchScrenFd, buf, pos));
     //LOG(LOG_DEBUG,"SET TOUCH SCREEN STATE %s",state == 0 ? "OFF" : "ON");
     //LOG_ARRAY(LOG_DEBUG, buf, pos, "%02x");
     pthread_mutex_unlock(&g_stUartDataTool[g_stDevicelist.touchScreen].logic_mutex);

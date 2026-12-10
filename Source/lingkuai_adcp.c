@@ -1160,7 +1160,7 @@ static int parse_old_bottom_track(const uint8_t* data, int length, ADCP_Data* re
     LOG(LOG_DEBUG, "Old format bottom track - Instrument: [%d, %d, %d], Earth: [%d, %d, %d], RPH: [%d, %d, %d],ava_detph: [%04.f]", 
         result->instrument_velocity[0], result->instrument_velocity[1], result->instrument_velocity[2],
         result->earth_velocity[0], result->earth_velocity[1], result->earth_velocity[2],
-        result->avg_rph[0], result->avg_rph[1], result->avg_rph[2]),g_fAvg_Depth;
+        result->avg_rph[0], result->avg_rph[1], result->avg_rph[2], g_fAvg_Depth);
     
     return index;
 }

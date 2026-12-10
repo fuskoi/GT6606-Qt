@@ -43,7 +43,7 @@ int SensorSendDataCmd(uint8_t SubAddr,uint8_t FuncCode, uint16_t RegAddr,uint16_
 	memcpy(buffer,(uint8_t * )&stSendFrame,sizeof(ModbusSendFrame));
 	LOG(LOG_DEBUG,"Coulomb send data is");
 	LOG_ARRAY(LOG_DEBUG,buffer,sizeof(ModbusSendFrame),"%02x");
-	write(g_stDevicelist.UartList[g_stDevicelist.Coulomb].i32fd, buffer, sizeof(ModbusSendFrame));
+	IGNORE_RESULT(write(g_stDevicelist.UartList[g_stDevicelist.Coulomb].i32fd, buffer, sizeof(ModbusSendFrame)));
 	return SUCCESS;
 }
 /*

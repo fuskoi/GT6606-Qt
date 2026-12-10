@@ -418,7 +418,7 @@ void FetchRemoteLogTask(void *arg)
     snprintf(cmd, sizeof(cmd), "wget -q http://%s:%d/log.lg -O %s",
              pTargetIp, LOG_SERVE_PORT, pLogParam->filePath);
     LOG(LOG_DEBUG, "FetchRemoteLogTask: cmd=%s", cmd);
-    system(cmd);
+    IGNORE_RESULT(system(cmd));
 
     if (access(pLogParam->filePath, F_OK) != 0)
     {

@@ -1623,7 +1623,7 @@ extern CurrMudsData g_stCurrMudsArray[MAX_LINE_NUM];//泥沙即时数据
 extern uint8_t g_u8Mode;
 extern ReportManuRotatorBody g_stManuRotatorResultBody;
 extern bool g_FinalDataisSending;	//是否正在发送最终数据
-int16_t g_i16CarReportEncoderFishHigh;//小车上报编码器垂线高度
+extern int16_t g_i16CarReportEncoderFishHigh;//小车上报编码器垂线高度
 extern int16_t g_i16FishHeightBase;   // 铅鱼高度基准偏移（触顶时记录）
 extern  bool g_b8IsmeasureingFlag; //是否正在测量
 extern uint32_t  g_final_u32WaterFlow;		//最终水流量

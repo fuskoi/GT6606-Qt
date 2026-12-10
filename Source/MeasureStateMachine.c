@@ -3377,8 +3377,6 @@ void Add_measure_Proc(void *arg)
     uint16_t u16datalen = stCommandPara.u16datalen;
 
     //LOG(LOG_DEBUG,"start AddMeauCtrl,data len is %d",u16datalen);
-    Start_stop_signal_inner stStart_stop;
-    
     uint8_t u8Start_Stop_signal = stCommandPara.u8ActionType;
 
     // 处理控制指令
@@ -3544,7 +3542,8 @@ void Add_measure_Proc(void *arg)
                 {
                     // 响应成功
                     depth_send_success = true;
-                    LOG(LOG_DEBUG, "SendSensorStartStopSignal sent successfully,signal is %s",stStart_stop.u8Start_stop_signal == START_SIGNAL ? "START_SIGNAL" : "STOP_SIGNAL");
+                    LOG(LOG_DEBUG, "SendSensorStartStopSignal sent successfully,signal is %s",
+                        stSignal_inner.u8Start_stop_signal == START_SIGNAL ? "START_SIGNAL" : "STOP_SIGNAL");
                 }
                 pthread_mutex_unlock(&g_stFrameResponse.mutex);
                 

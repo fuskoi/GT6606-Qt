@@ -19,9 +19,9 @@ RadarDatamanager g_stRadar_Manager = {0};
 
 // 发送查询命令：地址为addr
 int SendQueryCmd(uint8_t addr) {
-    char cmd[10];
+    char cmd[32];
     // 指令格式：@+地址+124+0+\r\n 
-    sprintf(cmd, "@ %d 124 0\r\n", (char)addr);
+    snprintf(cmd, sizeof(cmd), "@ %u 124 0\r\n", (unsigned)addr);
     LOG(LOG_DEBUG, "Send query command to %d", addr);
     LOG_ARRAY(LOG_DEBUG, cmd, strlen(cmd), "%c");
     return UartWrite(g_stDevicelist.UartList[g_stDevicelist.ncs].i32fd, (const unsigned char*)cmd, strlen(cmd));
@@ -29,8 +29,8 @@ int SendQueryCmd(uint8_t addr) {
 
 int QueryAddrCmd(void)
 {
-    char cmd[10];
-    sprintf(cmd, "@ ? 100 0\r\n");
+    char cmd[32];
+    snprintf(cmd, sizeof(cmd), "@ ? 100 0\r\n");
     return UartWrite(g_stDevicelist.UartList[g_stDevicelist.ncs].i32fd, (const unsigned char*)cmd, strlen(cmd));
 }
 

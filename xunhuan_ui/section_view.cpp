@@ -348,7 +348,7 @@ void SectionView::paintEvent(QPaintEvent *event)
     /* 轴刻度：更密一些 */
     {
         QFont f = font();
-        f.setPointSize(8);
+        f.setPixelSize(11);
         p.setFont(f);
         p.setPen(QColor(0x7f, 0x8c, 0x8d));
 
@@ -358,7 +358,7 @@ void SectionView::paintEvent(QPaintEvent *event)
             const float yv = ymax - t * (ymax - ymin);
             const float py = mapY(yv);
             p.drawLine(QPointF(plot.left() - 3, py), QPointF(plot.left(), py));
-            p.drawText(QRectF(plot.left() - 36, py - 6, 32, 12),
+            p.drawText(QRectF(plot.left() - 34, py - 5, 30, 10),
                        Qt::AlignRight | Qt::AlignVCenter,
                        QStringLiteral("%1").arg(yv, 0, 'f', 1));
         }
@@ -369,7 +369,7 @@ void SectionView::paintEvent(QPaintEvent *event)
             const float xv = xmin + t * (xmax - xmin);
             const float px = mapX(xv);
             p.drawLine(QPointF(px, plot.bottom()), QPointF(px, plot.bottom() + 3));
-            p.drawText(QRectF(px - 22, plot.bottom() + 3, 44, 12),
+            p.drawText(QRectF(px - 18, plot.bottom() + 2, 36, 10),
                        Qt::AlignHCenter | Qt::AlignVCenter,
                        QStringLiteral("%1").arg(xv, 0, 'f', 1));
         }
