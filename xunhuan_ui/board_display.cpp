@@ -1,15 +1,9 @@
 #include "board_display.h"
+#include "board_geometry.h"
 
 #include <QApplication>
 #include <QString>
 #include <QWidget>
-
-#ifndef BOARD_WIDTH
-#define BOARD_WIDTH 1280
-#endif
-#ifndef BOARD_HEIGHT
-#define BOARD_HEIGHT 800
-#endif
 
 namespace {
 
@@ -22,8 +16,10 @@ QWidget *ensureCover()
         g_cover = new QWidget(0, Qt::FramelessWindowHint | Qt::WindowStaysOnTopHint | Qt::Tool);
         g_cover->setObjectName(QStringLiteral("screenIdleCover"));
         g_cover->setStyleSheet(QStringLiteral("background-color:#000000;"));
-        g_cover->setGeometry(0, 0, BOARD_WIDTH, BOARD_HEIGHT);
+        g_cover->setGeometry(0, 0, BoardGeometry::width(), BoardGeometry::height());
         g_cover->setAttribute(Qt::WA_AcceptTouchEvents, true);
+    } else {
+        g_cover->setGeometry(0, 0, BoardGeometry::width(), BoardGeometry::height());
     }
     return g_cover;
 }

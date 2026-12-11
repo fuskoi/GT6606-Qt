@@ -12,6 +12,8 @@
 #include "log.h"
 #include "WebSeriver.h"
 #include "sichuan_history.h"
+#include "flow_report.h"
+#include "dacai.h"
 
 #include <stdio.h>
 #include <string.h>
@@ -368,7 +370,40 @@ void SichuanAmsOnMeasureDone(uint8_t code, uint16_t count, uint32_t water_level_
     /* 汇总记录落盘（TB/TE 补发用） */
     SichuanHistory_AddResult(s_cur_serial, s_sess.water_level_cm,
                              flow.flow_m3s, flow.avg_vel_mps, s_session_start);
+
+#if defined(RTU_DEVICE)
+    /* 转子流量报表 CSV：在解锁前拷贝会话测点，避免并发改写 */
+    {
+        SM_POINT report_pts[SC_SESSION_MAX];
+        uint16_t report_n = s_sess.count;
+        uint32_t wl = s_sess.water_level_cm;
+        uint16_t ser = (uint16_t)s_cur_serial;
+        time_t t0 = s_session_start;
+        time_t t1 = time(NULL);
+        SC_FLOW flow_copy = flow;
+        if (report_n > SC_SESSION_MAX)
+            report_n = SC_SESSION_MAX;
+        memcpy(report_pts, s_sess.points, sizeof(SM_POINT) * report_n);
+        pthread_mutex_unlock(&s_sess_mutex);
+
+        /* 同步到界面用的最终结果（流量内部单位 0.1 m3/s） */
+        g_FinalResult[AUTO_MEASUREMENT_ROTATOR].u16Element = ROTATOR;
+        g_FinalResult[AUTO_MEASUREMENT_ROTATOR].u32WaterFlow =
+            (uint32_t)(flow_copy.flow_m3s * 10.0f + 0.5f);
+        g_FinalResult[AUTO_MEASUREMENT_ROTATOR].u32Area =
+            (uint32_t)(flow_copy.area_m2 * 10.0f + 0.5f);
+        g_FinalResult[AUTO_MEASUREMENT_ROTATOR].u32AvagerSpeed =
+            (uint32_t)(flow_copy.avg_vel_mps * 1000.0f + 0.5f);
+
+        FlowReport_SaveRotatorCsv(report_pts, report_n, wl,
+                                  flow_copy.flow_m3s, flow_copy.area_m2, flow_copy.width_m,
+                                  flow_copy.max_depth_m, flow_copy.avg_depth_m,
+                                  flow_copy.avg_vel_mps, flow_copy.max_vel_mps, ser,
+                                  t0, t1);
+    }
+#else
     pthread_mutex_unlock(&s_sess_mutex);
+#endif
 
     LOG(LOG_INFO, "[四川] 测流结果: 流量 %.2f m3/s 面积 %.2f 水面宽 %.2f 测点 %u (code=%u)",
         (double)flow.flow_m3s, (double)flow.area_m2, (double)flow.width_m, flow.used, code);

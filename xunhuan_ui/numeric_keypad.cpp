@@ -1,5 +1,6 @@
 #include "numeric_keypad.h"
 #include "board_buzzer.h"
+#include "board_geometry.h"
 
 #include <QGridLayout>
 #include <QHBoxLayout>
@@ -16,29 +17,39 @@ NumericKeypadDialog::NumericKeypadDialog(const QString &title,
     , m_text(initial.trimmed())
 {
     setModal(true);
-    /* 窗口够大、数字键格子缩小，键与键之间更疏 */
-    /* 10.1 寸屏：键盘整体略放大，避免显示框被 max-height 裁字 */
-    setFixedSize(820, 720);
+    /* 设计稿约 820×720（相对 1280 屏）；按 BoardGeometry 缩放适配 1024/1280 */
+    const int kpW = BoardGeometry::s(656); /* 820 * 1024/1280 */
+    const int kpH = BoardGeometry::s(540); /* 720 * 1024/1280 */
+    setFixedSize(kpW, kpH);
     setStyleSheet(QStringLiteral(
-        "QDialog{background:#eef2f7;border:1px solid #cfd8e3;border-radius:12px;}"
-        "QLabel#kpTitle{color:#1f6fb2;font-size:24px;font-weight:800;}"
+        "QDialog{background:#eef2f7;border:1px solid #cfd8e3;border-radius:%1px;}"
+        "QLabel#kpTitle{color:#1f6fb2;font-size:%2px;font-weight:800;}"
         "QLabel#kpDisplay{"
-        "background:#ffffff;border:1px solid #b9c6d4;border-radius:8px;"
-        "color:#2c3e50;font-size:32px;font-weight:700;padding:12px 16px;"
+        "background:#ffffff;border:1px solid #b9c6d4;border-radius:%3px;"
+        "color:#2c3e50;font-size:%4px;font-weight:700;padding:%5px %6px;"
         "}"
         "QPushButton{"
         "background:#ffffff;color:#1f4e79;border:1px solid #b9c6d4;"
-        "border-radius:8px;min-height:64px;"
-        "font-size:26px;font-weight:800;outline:none;"
+        "border-radius:%3px;min-height:%7px;"
+        "font-size:%8px;font-weight:800;outline:none;"
         "}"
         "QPushButton:pressed{background:#e6ebf2;}"
         "QPushButton[role='warn']{background:#f0a04b;color:#ffffff;border:1px solid #d98935;}"
         "QPushButton[role='danger']{background:#e74c3c;color:#ffffff;border:1px solid #c0392b;}"
-        "QPushButton[role='primary']{background:#3498db;color:#ffffff;border:1px solid #2980b9;}"));
+        "QPushButton[role='primary']{background:#3498db;color:#ffffff;border:1px solid #2980b9;}")
+                      .arg(BoardGeometry::s(12))
+                      .arg(BoardGeometry::s(24))
+                      .arg(BoardGeometry::s(8))
+                      .arg(BoardGeometry::s(32))
+                      .arg(BoardGeometry::s(12))
+                      .arg(BoardGeometry::s(16))
+                      .arg(BoardGeometry::s(64))
+                      .arg(BoardGeometry::s(26)));
 
     QVBoxLayout *lay = new QVBoxLayout(this);
-    lay->setContentsMargins(26, 22, 26, 22);
-    lay->setSpacing(16);
+    lay->setContentsMargins(BoardGeometry::s(26), BoardGeometry::s(22),
+                            BoardGeometry::s(26), BoardGeometry::s(22));
+    lay->setSpacing(BoardGeometry::s(16));
 
     QLabel *t = new QLabel(title, this);
     t->setObjectName(QStringLiteral("kpTitle"));
@@ -47,13 +58,13 @@ NumericKeypadDialog::NumericKeypadDialog(const QString &title,
     m_display = new QLabel(this);
     m_display->setObjectName(QStringLiteral("kpDisplay"));
     m_display->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
-    m_display->setMinimumHeight(64);
+    m_display->setMinimumHeight(BoardGeometry::s(64));
     lay->addWidget(m_display);
     refreshDisplay();
 
     QGridLayout *g = new QGridLayout();
-    g->setHorizontalSpacing(16);
-    g->setVerticalSpacing(16);
+    g->setHorizontalSpacing(BoardGeometry::s(16));
+    g->setVerticalSpacing(BoardGeometry::s(16));
 
     const char *digits[9] = {"1", "2", "3", "4", "5", "6", "7", "8", "9"};
     for (int i = 0; i < 9; ++i) {

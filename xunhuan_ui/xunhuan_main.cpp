@@ -6,6 +6,7 @@
 #include <QTimer>
 
 #include "board_buzzer.h"
+#include "board_geometry.h"
 #include "button_beep_filter.h"
 #include "screen_idle_filter.h"
 #include "xunhuan_mainwindow.h"
@@ -35,13 +36,6 @@ public:
 extern "C" {
 #include "build_version.h"
 }
-
-#ifndef BOARD_WIDTH
-#define BOARD_WIDTH 1280
-#endif
-#ifndef BOARD_HEIGHT
-#define BOARD_HEIGHT 800
-#endif
 
 static void onPosixSignal(int)
 {
@@ -75,13 +69,17 @@ int main(int argc, char *argv[])
     BoardBuzzer::instance()->openDevice();
     app.installEventFilter(new ButtonBeepFilter(&app));
 
+    BoardGeometry::init();
+    const int bw = BoardGeometry::width();
+    const int bh = BoardGeometry::height();
+
     XunhuanMainWindow w;
     w.setWindowFlags(Qt::FramelessWindowHint);
-    w.setFixedSize(BOARD_WIDTH, BOARD_HEIGHT);
-    w.setGeometry(0, 0, BOARD_WIDTH, BOARD_HEIGHT);
+    w.setFixedSize(bw, bh);
+    w.setGeometry(0, 0, bw, bh);
     w.show();
     w.showFullScreen();
-    w.setFixedSize(BOARD_WIDTH, BOARD_HEIGHT);
+    w.setFixedSize(bw, bh);
     w.move(0, 0);
     app.processEvents();
 

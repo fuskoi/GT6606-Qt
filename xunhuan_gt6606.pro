@@ -22,6 +22,7 @@ SOURCES += \
     xunhuan_ui/section_view.cpp \
     xunhuan_ui/board_buzzer.cpp \
     xunhuan_ui/board_display.cpp \
+    xunhuan_ui/board_geometry.cpp \
     xunhuan_ui/button_beep_filter.cpp \
     xunhuan_ui/screen_idle_filter.cpp \
     xunhuan/xunhuan_ui_bridge.c \
@@ -36,6 +37,7 @@ SOURCES += \
     Source/Doppler.c \
     Source/dtudata_proc.c \
     Source/Encoder.c \
+    Source/flow_report.c \
     Source/lingkuai_adcp.c \
     Source/LinkList.c \
     Source/log.c \
@@ -78,6 +80,7 @@ HEADERS += \
     xunhuan_ui/section_view.h \
     xunhuan_ui/board_buzzer.h \
     xunhuan_ui/board_display.h \
+    xunhuan_ui/board_geometry.h \
     xunhuan_ui/button_beep_filter.h \
     xunhuan_ui/screen_idle_filter.h
 

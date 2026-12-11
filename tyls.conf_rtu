@@ -16,7 +16,7 @@ baudrate5 = 9600
 baudrate6 = 38400
 
 StationID =20250328
-CenterStationID =0
+CenterStationID =1
 
 Relay_2_port_power_Addr = 1
 Relay_2_port_break_Addr = 48

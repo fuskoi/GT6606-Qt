@@ -29,6 +29,8 @@ SYNC_FILES = [
     "xunhuan_ui/section_view.h",
     "xunhuan_ui/board_display.cpp",
     "xunhuan_ui/board_display.h",
+    "xunhuan_ui/board_geometry.cpp",
+    "xunhuan_ui/board_geometry.h",
     "xunhuan_ui/board_buzzer.cpp",
     "xunhuan_ui/board_buzzer.h",
     "xunhuan_ui/screen_idle_filter.cpp",
@@ -39,6 +41,9 @@ SYNC_FILES = [
     "Include/Common.h",
     "Include/dacai.h",
     "Include/WebSeriver.h",
+    "Include/flow_report.h",
+    "Include/simple_measure.h",
+    "Include/sichuan_ams.h",
     "Source/Sysinit.c",
     "Source/dacai.c",
     "Source/dtudata_proc.c",
@@ -48,11 +53,14 @@ SYNC_FILES = [
     "Source/WebSeriver.c",
     "Source/zigbee_Data_proc.c",
     "Source/send_queue.c",
+    "Source/flow_report.c",
+    "Source/sichuan_ams_report.c",
     "main/main.c",
     "tyls.conf_rtu",
     "build_xunhuan_arm.sh",
     "deploy_xunhuan.sh",
     "run_xunhuan.sh",
+    "enable_usb_export.sh",
 ]
 
 
@@ -162,24 +170,29 @@ def main():
 
     print("=== deploy board", BOARD, flush=True)
     board = ssh_connect(BOARD, BOARD_USER, BOARD_PASS, bind_ip=BOARD_BIND)
-    run(board, "mkdir -p %s; killall xunhuan_gt6606 2>/dev/null || true" % BOARD_DIR)
+    run(board, "mkdir -p %s/reports; killall xunhuan_gt6606 2>/dev/null || true" % BOARD_DIR)
     sftp = board.open_sftp()
     sftp.put(LOCAL_BIN, BOARD_DIR + "/xunhuan_gt6606.new")
     sftp.put(os.path.join(ROOT, "tyls.conf_rtu"), BOARD_DIR + "/tyls.conf_rtu")
     sftp.put(os.path.join(ROOT, "run_xunhuan.sh"), BOARD_DIR + "/run_xunhuan.sh")
+    usb_sh = os.path.join(ROOT, "enable_usb_export.sh")
+    if os.path.isfile(usb_sh):
+        sftp.put(usb_sh, BOARD_DIR + "/enable_usb_export.sh")
+        sftp.chmod(BOARD_DIR + "/enable_usb_export.sh", 0o755)
     sftp.chmod(BOARD_DIR + "/xunhuan_gt6606.new", 0o755)
     sftp.chmod(BOARD_DIR + "/run_xunhuan.sh", 0o755)
     sftp.close()
     run(
         board,
         "mv -f %s/xunhuan_gt6606.new %s/xunhuan_gt6606; "
-        "chmod +x %s/xunhuan_gt6606 %s/run_xunhuan.sh; "
-        "ls -la %s/xunhuan_gt6606; "
+        "chmod +x %s/xunhuan_gt6606 %s/run_xunhuan.sh %s/enable_usb_export.sh 2>/dev/null; "
+        "ls -la %s/xunhuan_gt6606 %s/reports; "
         "echo virtual_size=$(cat /sys/class/graphics/fb0/virtual_size 2>/dev/null); "
         "cd %s && ./run_xunhuan.sh >/tmp/xunhuan_ui.log 2>&1 & sleep 3; "
         "ps aux | grep '[x]unhuan_gt6606'; "
+        "strings %s/xunhuan_gt6606 | grep -E '流量报表|FlowReport|reports' | head -20; "
         "tail -40 /tmp/xunhuan_ui.log 2>/dev/null"
-        % (BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR),
+        % (BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR, BOARD_DIR),
     )
     board.close()
     print("ALL DONE", flush=True)

@@ -1,12 +1,17 @@
 #include "xunhuan_mainwindow.h"
+#include "board_geometry.h"
 #include "numeric_keypad.h"
 #include "section_view.h"
 
+#include <QAbstractItemView>
+#include <QAbstractItemView>
 #include <QApplication>
 #include <QDateTime>
 #include <QDialog>
 #include <QEvent>
 #include <QFile>
+#include <QVector>
+#include <QVector>
 #include <QFont>
 #include <QFrame>
 #include <QGridLayout>
@@ -14,6 +19,7 @@
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QLineEdit>
+#include <QListWidget>
 #include <QMouseEvent>
 #include <QPushButton>
 #include <QScrollArea>
@@ -34,25 +40,13 @@
 extern "C" {
 #include "XunhuanApp.h"
 #include "xunhuan_ui_bridge.h"
+#include "flow_report.h"
 }
 
-#ifndef BOARD_WIDTH
-#define BOARD_WIDTH 1280
-#endif
-#ifndef BOARD_HEIGHT
-#define BOARD_HEIGHT 800
-#endif
-
-/* 设计基准 7 寸 1024×600；10.1 寸 1280×800 等按比例放大触控字号/间距 */
-static inline double uiScale()
-{
-    const double sx = (double)BOARD_WIDTH / 1024.0;
-    const double sy = (double)BOARD_HEIGHT / 600.0;
-    return (sx + sy) * 0.5;
-}
+/* 设计基准 7 寸 1024×600；运行时按实际屏缩放（见 BoardGeometry） */
 static inline int uiS(int px)
 {
-    return qMax(1, (int)qRound(px * uiScale()));
+    return BoardGeometry::s(px);
 }
 
 enum {
@@ -635,7 +629,7 @@ void XunhuanMainWindow::buildUi()
     m_stack->addWidget(wrapWithBack(sysBody, QStringLiteral("系统")));
 
     m_stack->setCurrentIndex(PAGE_HOME);
-    setFixedSize(BOARD_WIDTH, BOARD_HEIGHT);
+    setFixedSize(BoardGeometry::width(), BoardGeometry::height());
 
     m_toast = new QLabel(m_root);
     m_toast->setAlignment(Qt::AlignCenter);
@@ -1458,19 +1452,156 @@ QWidget *XunhuanMainWindow::buildSystemPage()
     QHBoxLayout *act = new QHBoxLayout();
     act->setSpacing(10);
     m_btnReloadLog = makeActionBtn(page, QStringLiteral("刷新本地日志"), "primary");
+    QPushButton *btnExport = makeActionBtn(page, QStringLiteral("导出报表"), "primary");
     QPushButton *btnReboot = makeActionBtn(page, QStringLiteral("重启设备"), "warn");
     QPushButton *btnExit = makeActionBtn(page, QStringLiteral("退出程序"), "danger");
     m_btnReloadLog->setMinimumHeight(uiS(56));
+    btnExport->setMinimumHeight(uiS(56));
     btnReboot->setMinimumHeight(uiS(56));
     btnExit->setMinimumHeight(uiS(56));
     connect(m_btnReloadLog, SIGNAL(clicked()), this, SLOT(onReloadLocalLog()));
+    connect(btnExport, SIGNAL(clicked()), this, SLOT(onExportFlowReport()));
     connect(btnReboot, SIGNAL(clicked()), this, SLOT(onRebootDevice()));
     connect(btnExit, SIGNAL(clicked()), this, SLOT(onExit()));
     act->addWidget(m_btnReloadLog, 1);
+    act->addWidget(btnExport, 1);
     act->addWidget(btnReboot, 1);
     act->addWidget(btnExit, 1);
     lay->addLayout(act);
     return page;
+}
+
+void XunhuanMainWindow::onExportFlowReport()
+{
+    FlowReportItem items[FLOW_REPORT_LIST_MAX];
+    const int count = FlowReport_List(items, FLOW_REPORT_LIST_MAX);
+    if (count < 0) {
+        showToast(QStringLiteral("报表目录不可用"));
+        return;
+    }
+    if (count == 0) {
+        showToast(QStringLiteral("暂无报表（测流完成后才会生成）"));
+        return;
+    }
+
+    QDialog dlg(this, Qt::FramelessWindowHint | Qt::Dialog);
+    dlg.setModal(true);
+    dlg.setFixedSize(BoardGeometry::width() - uiS(80),
+                     BoardGeometry::height() - uiS(80));
+    dlg.setStyleSheet(QStringLiteral(
+        "QDialog{background:#ffffff;border:1px solid #d8dee6;border-radius:%1px;}"
+        "QLabel#expTitle{color:#1f6fb2;font-size:%2px;font-weight:800;}"
+        "QLabel#expHint{color:#7f8c8d;font-size:%3px;}"
+        "QListWidget{"
+        "background:#f7f9fc;border:1px solid #d8dee6;border-radius:%1px;"
+        "font-size:%4px;outline:none;"
+        "}"
+        "QListWidget::item{min-height:%5px;padding:%6px %7px;}"
+        "QListWidget::item:selected{background:#3498db;color:#ffffff;}"
+        "QPushButton{"
+        "background:#3498db;color:#ffffff;border:none;"
+        "border-radius:%1px;min-height:%8px;font-size:%4px;font-weight:800;"
+        "outline:none;"
+        "}"
+        "QPushButton:pressed{background:#1f6fb2;}"
+        "QPushButton[role='muted']{background:#95a5a6;}"
+        "QPushButton[role='warn']{background:#f39c12;}")
+                          .arg(uiS(10))
+                          .arg(uiS(22))
+                          .arg(uiS(15))
+                          .arg(uiS(18))
+                          .arg(uiS(52))
+                          .arg(uiS(8))
+                          .arg(uiS(12))
+                          .arg(uiS(56)));
+
+    QVBoxLayout *lay = new QVBoxLayout(&dlg);
+    lay->setContentsMargins(uiS(18), uiS(16), uiS(18), uiS(16));
+    lay->setSpacing(uiS(10));
+
+    QLabel *title = new QLabel(QStringLiteral("选择要导出的测次报表"), &dlg);
+    title->setObjectName(QStringLiteral("expTitle"));
+    lay->addWidget(title);
+
+    QLabel *hint = new QLabel(
+        QStringLiteral("每次测流完成后自动保存；可多选。共 %1 份").arg(count), &dlg);
+    hint->setObjectName(QStringLiteral("expHint"));
+    lay->addWidget(hint);
+
+    QListWidget *list = new QListWidget(&dlg);
+    list->setSelectionMode(QAbstractItemView::ExtendedSelection);
+    list->setFocusPolicy(Qt::NoFocus);
+    for (int i = 0; i < count; ++i) {
+        const QString text = QStringLiteral("%1    %2")
+                                 .arg(QString::fromUtf8(items[i].display))
+                                 .arg(QString::fromUtf8(items[i].name));
+        QListWidgetItem *it = new QListWidgetItem(text, list);
+        it->setData(Qt::UserRole, QString::fromUtf8(items[i].name));
+    }
+    if (list->count() > 0)
+        list->setCurrentRow(0);
+    lay->addWidget(list, 1);
+
+    QHBoxLayout *row = new QHBoxLayout();
+    row->setSpacing(uiS(10));
+    QPushButton *btnCancel = new QPushButton(QStringLiteral("取消"), &dlg);
+    QPushButton *btnAll = new QPushButton(QStringLiteral("全部导出"), &dlg);
+    QPushButton *btnSel = new QPushButton(QStringLiteral("导出选中"), &dlg);
+    btnCancel->setProperty("role", QStringLiteral("muted"));
+    btnAll->setProperty("role", QStringLiteral("warn"));
+    btnCancel->setFocusPolicy(Qt::NoFocus);
+    btnAll->setFocusPolicy(Qt::NoFocus);
+    btnSel->setFocusPolicy(Qt::NoFocus);
+    row->addWidget(btnCancel, 1);
+    row->addWidget(btnAll, 1);
+    row->addWidget(btnSel, 1);
+    lay->addLayout(row);
+
+    connect(btnCancel, SIGNAL(clicked()), &dlg, SLOT(reject()));
+
+    char msg[256];
+    msg[0] = '\0';
+    int copied = 0;
+    bool did = false;
+
+    connect(btnSel, &QPushButton::clicked, &dlg, [&]() {
+        const QList<QListWidgetItem *> sel = list->selectedItems();
+        if (sel.isEmpty()) {
+            showToast(QStringLiteral("请先选择测次"));
+            return;
+        }
+        QVector<QByteArray> owned;
+        QVector<const char *> names;
+        owned.reserve(sel.size());
+        names.reserve(sel.size());
+        for (int i = 0; i < sel.size(); ++i) {
+            owned.append(sel.at(i)->data(Qt::UserRole).toString().toUtf8());
+            names.append(owned.last().constData());
+        }
+        msg[0] = '\0';
+        copied = FlowReport_ExportNamedToUsb(names.constData(), names.size(),
+                                             msg, sizeof(msg));
+        did = true;
+        dlg.accept();
+    });
+    connect(btnAll, &QPushButton::clicked, &dlg, [&]() {
+        msg[0] = '\0';
+        copied = FlowReport_ExportToUsb(msg, sizeof(msg));
+        did = true;
+        dlg.accept();
+    });
+
+    const QPoint c = mapToGlobal(rect().center());
+    dlg.move(c.x() - dlg.width() / 2, c.y() - dlg.height() / 2);
+    if (dlg.exec() != QDialog::Accepted || !did)
+        return;
+
+    const QString tip = msg[0]
+                            ? QString::fromUtf8(msg)
+                            : (copied > 0 ? QStringLiteral("导出完成")
+                                          : QStringLiteral("导出失败"));
+    showToast(tip);
+    appendUiLog(QStringLiteral("[报表] %1").arg(tip));
 }
 
 void XunhuanMainWindow::loadLocalLogView()

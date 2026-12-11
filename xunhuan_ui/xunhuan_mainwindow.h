@@ -50,6 +50,7 @@ private slots:
     void onToggleCfgField();
     void onCfgFieldClicked();
     void onReloadLocalLog();
+    void onExportFlowReport();
     void onLogTabChanged(int index);
     void onBackToHome();
     void onHideToast();
