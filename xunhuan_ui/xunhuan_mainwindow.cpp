@@ -41,6 +41,7 @@ extern "C" {
 #include "XunhuanApp.h"
 #include "xunhuan_ui_bridge.h"
 #include "flow_report.h"
+#include "build_version.h"
 }
 
 /* 设计基准 7 寸 1024×600；运行时按实际屏缩放（见 BoardGeometry） */
@@ -626,7 +627,9 @@ void XunhuanMainWindow::buildUi()
     m_stack->addWidget(buildConfigPage());
 
     QWidget *sysBody = buildSystemPage();
-    m_stack->addWidget(wrapWithBack(sysBody, QStringLiteral("系统")));
+    m_stack->addWidget(wrapWithBack(
+        sysBody,
+        QStringLiteral("系统  %1").arg(QString::fromLatin1(XUNHUAN_APP_VERSION))));
 
     m_stack->setCurrentIndex(PAGE_HOME);
     setFixedSize(BoardGeometry::width(), BoardGeometry::height());

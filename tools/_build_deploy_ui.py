@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
-"""Sync UI sources to VM, build, fetch binary, deploy to board."""
+"""Sync UI sources to VM, build, fetch binary back to project, deploy to board.
+
+每次编译成功后会把 RTU 二进制拷回工程根目录：
+  xunhuan_gt6606.arm
+  xunhuan_gt6606          （同内容，便于对照）
+"""
 import os
+import shutil
 import socket
 import time
 import paramiko
@@ -16,6 +22,7 @@ BOARD_PASS = "htnice"
 BOARD_DIR = "/work/xunhuan"
 BOARD_BIND = os.environ.get("BOARD_BIND")  # optional local bind IP
 LOCAL_BIN = os.path.join(ROOT, "xunhuan_gt6606.arm")
+LOCAL_BIN_ALIAS = os.path.join(ROOT, "xunhuan_gt6606")
 
 SYNC_FILES = [
     "xunhuan_ui/xunhuan_mainwindow.cpp",
@@ -161,12 +168,23 @@ def main():
     remote_bin = VM_DIR + "/xunhuan_gt6606"
     run(vm, "ls -la %s; file %s" % (remote_bin, remote_bin))
 
-    print("=== fetch binary", remote_bin, "->", LOCAL_BIN, flush=True)
+    print("=== fetch binary -> project", flush=True)
     sftp = vm.open_sftp()
-    sftp.get(remote_bin, LOCAL_BIN)
+    tmp = LOCAL_BIN + ".new"
+    sftp.get(remote_bin, tmp)
     sftp.close()
     vm.close()
-    print("binary size", os.path.getsize(LOCAL_BIN), flush=True)
+    # 原子替换到工程根目录，并保留一份无后缀副本
+    if os.path.isfile(LOCAL_BIN):
+        try:
+            os.remove(LOCAL_BIN)
+        except OSError:
+            pass
+    os.replace(tmp, LOCAL_BIN)
+    shutil.copy2(LOCAL_BIN, LOCAL_BIN_ALIAS)
+    size = os.path.getsize(LOCAL_BIN)
+    print("copied RTU binary:", LOCAL_BIN, "(%d bytes)" % size, flush=True)
+    print("copied RTU binary:", LOCAL_BIN_ALIAS, flush=True)
 
     print("=== deploy board", BOARD, flush=True)
     board = ssh_connect(BOARD, BOARD_USER, BOARD_PASS, bind_ip=BOARD_BIND)
